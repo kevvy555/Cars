@@ -1,0 +1,63 @@
+{
+  "projects": [
+    {
+      "id": "clubman",
+      "name": "Mini Clubman Estate Restoration",
+      "short": "Clubman Estate",
+      "summary": "Most parts are already on hand. Start with outstanding jobs and flag anything that needs restoring or buying new."
+    },
+    {
+      "id": "cooper-s",
+      "name": "Mini Cooper S Build",
+      "short": "Cooper S",
+      "summary": "Starting from a bare shell. Confirm the build specification before matching parts to each assembly."
+    }
+  ],
+  "people": [],
+  "resources": [],
+  "catalogue": [],
+  "references": [
+    {
+      "title": "Somerford Mini · Subframes",
+      "url": "https://www.somerfordmini.co.uk/catalog?cPath=100680_100813_100866"
+    },
+    {
+      "title": "Mini Spares · Catalogues and manuals",
+      "url": "https://www.minispares.com/catalogues/"
+    }
+  ],
+  "categories": [
+    "Specification",
+    "Inspection",
+    "Dismantling",
+    "Bodyshell",
+    "Paint",
+    "Corrosion protection",
+    "Front subframe",
+    "Rear subframe",
+    "Front suspension",
+    "Rear suspension",
+    "Steering",
+    "Brakes",
+    "Engine",
+    "Gearbox",
+    "Clutch",
+    "Driveshafts and hubs",
+    "Fuel",
+    "Cooling",
+    "Exhaust",
+    "Electrical",
+    "Lighting",
+    "Instruments",
+    "Heating",
+    "Doors",
+    "Glass and seals",
+    "Interior",
+    "Exterior trim",
+    "Wheels and tyres",
+    "Final assembly",
+    "Commissioning",
+    "Documentation",
+    "Detailing"
+  ]
+}
