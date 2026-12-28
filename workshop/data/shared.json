@@ -4,18 +4,679 @@
       "id": "clubman",
       "name": "Mini Clubman Estate Restoration",
       "short": "Clubman Estate",
-      "summary": "Most parts are already on hand. Start with outstanding jobs and flag anything that needs restoring or buying new."
+      "summary": "1979 · Rebuilt 1100 · Final spraying targeted for August 2027. January and February focus on preparation and shell repairs."
     },
     {
       "id": "cooper-s",
       "name": "Mini Cooper S Build",
       "short": "Cooper S",
-      "summary": "Starting from a bare shell. Confirm the build specification before matching parts to each assembly."
+      "summary": "Bare shell · Prepare for sandblasting and spraying, with May 2027 reserved for shell work. Main build follows Clubman completion."
     }
   ],
-  "people": [],
+  "people": [
+    {
+      "id": "kevin",
+      "name": "Kevin",
+      "role": "Welding, complex mechanical work and engine refitting"
+    },
+    {
+      "id": "tammy",
+      "name": "Tammy",
+      "role": "Parts restoration, body rust removal and spray painting"
+    }
+  ],
   "resources": [],
-  "catalogue": [],
+  "catalogue": [
+    {
+      "id": "clubman-front-panel",
+      "name": "Clubman Estate front panel",
+      "category": "Bodyshell",
+      "references": [
+        {
+          "title": "Clubman condition report · CE-J001",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-wing-l",
+      "name": "Left front wing",
+      "category": "Bodyshell",
+      "references": [
+        {
+          "title": "Clubman panel inventory · CE-J002",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-wing-r",
+      "name": "Right front wing",
+      "category": "Bodyshell",
+      "references": [
+        {
+          "title": "Clubman panel inventory · CE-J002",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-a-panels",
+      "name": "A-panels",
+      "category": "Bodyshell",
+      "references": [
+        {
+          "title": "Clubman panel inventory · CE-J002",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-a-post-r",
+      "name": "Right-hand A-post",
+      "category": "Bodyshell",
+      "references": [
+        {
+          "title": "Clubman panel inventory · CE-J002",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-forward-set",
+      "name": "Panels ahead of the A-posts (set)",
+      "category": "Bodyshell",
+      "references": [
+        {
+          "title": "Clubman panel inventory · CE-J002",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-half-floor-l",
+      "name": "Left half-floor including inner and outer sills",
+      "category": "Bodyshell",
+      "references": [
+        {
+          "title": "Clubman mechanical and stock review · CE-J003",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-window-set",
+      "name": "Rear side window repair panels (set)",
+      "category": "Bodyshell",
+      "references": [
+        {
+          "title": "Clubman mechanical and stock review · CE-J003",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-disc-set",
+      "name": "Front disc conversion components (set)",
+      "category": "Brakes",
+      "references": [
+        {
+          "title": "Clubman mechanical and stock review · CE-J003",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-exhaust",
+      "name": "New exhaust system excluding manifold",
+      "category": "Exhaust",
+      "references": [
+        {
+          "title": "Clubman mechanical and stock review · CE-J003",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-manifold",
+      "name": "Exhaust manifold",
+      "category": "Exhaust",
+      "references": [
+        {
+          "title": "Clubman mechanical and stock review · CE-J003",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-engine",
+      "name": "1100 engine",
+      "category": "Engine",
+      "references": [
+        {
+          "title": "Clubman mechanical and stock review · CE-J003",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-front-subframe",
+      "name": "Front subframe",
+      "category": "Front subframe",
+      "references": [
+        {
+          "title": "Clubman mechanical and stock review · CE-J003",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-front-suspension",
+      "name": "Front suspension (set)",
+      "category": "Front suspension",
+      "references": [
+        {
+          "title": "Clubman mechanical and stock review · CE-J003",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-rear-suspension",
+      "name": "Rear suspension (set)",
+      "category": "Rear suspension",
+      "references": [
+        {
+          "title": "Clubman mechanical and stock review · CE-J003",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-rack",
+      "name": "Steering rack",
+      "category": "Steering",
+      "references": [
+        {
+          "title": "Clubman mechanical and stock review · CE-J003",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-tank",
+      "name": "Fuel tank",
+      "category": "Fuel",
+      "references": [
+        {
+          "title": "Clubman mechanical and stock review · CE-J003",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-lines",
+      "name": "Fuel lines (set)",
+      "category": "Fuel",
+      "references": [
+        {
+          "title": "Clubman mechanical and stock review · CE-J003",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-battery",
+      "name": "New battery",
+      "category": "Electrical",
+      "references": [
+        {
+          "title": "Clubman review · CE-J006",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-loom-new",
+      "name": "Replacement wiring loom",
+      "category": "Electrical",
+      "references": [
+        {
+          "title": "Clubman review · CE-J006",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-hoses",
+      "name": "Coolant hoses (set)",
+      "category": "Cooling",
+      "references": [
+        {
+          "title": "Clubman review · CE-J006",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-radiator",
+      "name": "Radiator",
+      "category": "Cooling",
+      "references": [
+        {
+          "title": "Clubman review · CE-J006",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-heater",
+      "name": "Heater with controls, cables and ducting",
+      "category": "Heating",
+      "references": [
+        {
+          "title": "Clubman review · CE-J006",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-water-pump",
+      "name": "Water pump",
+      "category": "Cooling",
+      "references": [
+        {
+          "title": "Clubman review · CE-J006",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-loom-original",
+      "name": "Original wiring loom",
+      "category": "Electrical",
+      "references": [
+        {
+          "title": "Clubman review · CE-J006",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-under-carpet-insulation",
+      "name": "Under-carpet soundproofing (set)",
+      "category": "Interior",
+      "references": [
+        {
+          "title": "Clubman interior review · CE-J007",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-rear-interior-panels",
+      "name": "Rear interior side panels (set)",
+      "category": "Interior",
+      "references": [
+        {
+          "title": "Clubman interior review · CE-J007",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-side-rubbers",
+      "name": "Rear side window rubbers (set)",
+      "category": "Glass and seals",
+      "references": [
+        {
+          "title": "Clubman doors and glazing review · CE-J008",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-side-glass",
+      "name": "Rear side window glass (set)",
+      "category": "Glass and seals",
+      "references": [
+        {
+          "title": "Clubman doors and glazing review · CE-J008",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-barn-doors",
+      "name": "Rear barn doors (pair)",
+      "category": "Doors",
+      "references": [
+        {
+          "title": "Clubman doors and glazing review · CE-J008",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-hinges",
+      "name": "Door hinges (set)",
+      "category": "Doors",
+      "references": [
+        {
+          "title": "Clubman doors and glazing review · CE-J008",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-window-channels",
+      "name": "Front window seals and channels (set)",
+      "category": "Glass and seals",
+      "references": [
+        {
+          "title": "Clubman doors and glazing review · CE-J008",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-wipers-washers",
+      "name": "Wipers and washer system",
+      "category": "Electrical",
+      "references": [
+        {
+          "title": "Clubman doors and glazing review · CE-J008",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-windscreen",
+      "name": "Windscreen with rubber and locking strip",
+      "category": "Glass and seals",
+      "references": [
+        {
+          "title": "Clubman doors and glazing review · CE-J008",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-front-bumper",
+      "name": "Front bumper",
+      "category": "Exterior trim",
+      "references": [
+        {
+          "title": "Clubman exterior trim review · CE-J009",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-rear-bumpers",
+      "name": "Rear bumpers (set)",
+      "category": "Exterior trim",
+      "references": [
+        {
+          "title": "Clubman exterior trim review · CE-J009",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-lamp-rims",
+      "name": "Headlamp surrounds (pair)",
+      "category": "Exterior trim",
+      "references": [
+        {
+          "title": "Clubman exterior trim review · CE-J009",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-grille",
+      "name": "Front grille",
+      "category": "Exterior trim",
+      "references": [
+        {
+          "title": "Clubman exterior trim review · CE-J009",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-mirrors",
+      "name": "Exterior mirrors (set)",
+      "category": "Exterior trim",
+      "references": [
+        {
+          "title": "Clubman exterior trim review · CE-J009",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-badges",
+      "name": "Badges and lettering (set)",
+      "category": "Exterior trim",
+      "references": [
+        {
+          "title": "Clubman exterior trim review · CE-J009",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-plates",
+      "name": "Number plates (set)",
+      "category": "Exterior trim",
+      "references": [
+        {
+          "title": "Clubman exterior trim review · CE-J009",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-plate-lamps",
+      "name": "Number plate lights (set)",
+      "category": "Lighting",
+      "references": [
+        {
+          "title": "Clubman exterior trim review · CE-J009",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-side-trim",
+      "name": "Replacement side trim and mouldings (set)",
+      "category": "Exterior trim",
+      "references": [
+        {
+          "title": "Clubman exterior trim review · CE-J009",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-arch-trim",
+      "name": "Replacement wheel arch trims (set)",
+      "category": "Exterior trim",
+      "references": [
+        {
+          "title": "Clubman exterior trim review · CE-J009",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-steel-wheels",
+      "name": "10-inch steel road wheel",
+      "category": "Wheels and tyres",
+      "references": [
+        {
+          "title": "Clubman wheel review · CE-J010",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-road-tyres",
+      "name": "Road tyre for 10-inch steel wheel",
+      "category": "Wheels and tyres",
+      "references": [
+        {
+          "title": "Clubman wheel review · CE-J010",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-wheel-nuts",
+      "name": "Wheel nuts (set)",
+      "category": "Wheels and tyres",
+      "references": [
+        {
+          "title": "Clubman wheel review · CE-J010",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-wheel-caps",
+      "name": "Hubcaps or centre caps (set)",
+      "category": "Wheels and tyres",
+      "references": [
+        {
+          "title": "Clubman wheel review · CE-J010",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-wheel-tools",
+      "name": "Jack and wheel brace (set)",
+      "category": "Wheels and tyres",
+      "references": [
+        {
+          "title": "Clubman wheel review · CE-J010",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-mounts",
+      "name": "Engine mounts and fittings (set)",
+      "category": "Engine",
+      "references": [
+        {
+          "title": "Clubman commissioning review · CE-J011",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-clutch",
+      "name": "Clutch",
+      "category": "Clutch",
+      "references": [
+        {
+          "title": "Clubman commissioning review · CE-J011",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-fuel-pump",
+      "name": "Fuel pump",
+      "category": "Fuel",
+      "references": [
+        {
+          "title": "Clubman commissioning review · CE-J011",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-carb",
+      "name": "Carburettor",
+      "category": "Fuel",
+      "references": [
+        {
+          "title": "Clubman commissioning review · CE-J011",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-shafts",
+      "name": "Existing driveshafts and CV joints (set)",
+      "category": "Driveshafts and hubs",
+      "references": [
+        {
+          "title": "Clubman commissioning review · CE-J011",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-brake-pipes",
+      "name": "Brake pipes (set)",
+      "category": "Brakes",
+      "references": [
+        {
+          "title": "Clubman commissioning review · CE-J011",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-brake-hoses",
+      "name": "Brake hoses (set)",
+      "category": "Brakes",
+      "references": [
+        {
+          "title": "Clubman commissioning review · CE-J011",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-rear-brakes",
+      "name": "Rear brake assemblies (set)",
+      "category": "Brakes",
+      "references": [
+        {
+          "title": "Clubman commissioning review · CE-J011",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-handbrake",
+      "name": "Handbrake cables (set)",
+      "category": "Brakes",
+      "references": [
+        {
+          "title": "Clubman commissioning review · CE-J011",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    },
+    {
+      "id": "clubman-oil",
+      "name": "Engine oil (one fill)",
+      "category": "Engine",
+      "references": [
+        {
+          "title": "Clubman commissioning review · CE-J011",
+          "url": "https://kevvy555.github.io/Cars/workshop/#clubman/journal"
+        }
+      ]
+    }
+  ],
   "references": [
     {
       "title": "Somerford Mini · Subframes",

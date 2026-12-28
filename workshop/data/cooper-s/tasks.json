@@ -1,1 +1,40 @@
-[]
+[
+  {
+    "id": "CS-001",
+    "title": "Identify shell welding needed before sandblasting",
+    "category": "Inspection",
+    "owner": "kevin",
+    "assigned": [
+      "kevin"
+    ],
+    "status": "Not started",
+    "parts": [],
+    "dependsOn": [],
+    "planned": [
+      "2027-04-21",
+      "2027-04-30"
+    ],
+    "notes": "List repairs and estimate welding hours before May. Check what is needed for blasting and spraying.",
+    "stage": "Shell inspection and welding"
+  },
+  {
+    "id": "CS-002",
+    "title": "Prepare and weld the shell for sandblasting and spraying",
+    "category": "Bodyshell",
+    "owner": "kevin",
+    "assigned": [
+      "kevin"
+    ],
+    "status": "Not started",
+    "parts": [],
+    "dependsOn": [
+      "CS-001"
+    ],
+    "planned": [
+      "2027-05-01",
+      "2027-05-31"
+    ],
+    "notes": "Reserved month. Hours and exact scope depend on inspection. No blasting or spraying appointment assumed.",
+    "stage": "Shell inspection and welding"
+  }
+]

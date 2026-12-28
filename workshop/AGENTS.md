@@ -62,3 +62,7 @@ Owned includes installed and ready units. Ready excludes fitted units. Ordered c
 Supply specification fields as text or null. Budget is a number or null. Expenses have id, title, amount and status (Estimate, Committed or Paid). Move entries between states. Split deposits and balances to avoid double counting. Only ledger entries contribute to spend. References use the shared link format.
 
 Journal, decisions and milestones have id, title, notes and date (required for journal). Use Open for unresolved decisions and Agreed or Declined once decided. Preserve past decisions. Optional photo paths use images/filename.jpg relative to workshop. PNG and WebP also work.
+
+### Photo history
+
+Group photographs in project.json under photoHistory by camera capture date, with date, title, summary and photos. Each shot has a stable id, time in HH:MM:SS, original filename and caption. Preserve camera-local time and check uncertain timestamps before publishing. Keep historical observations separate from current job completion. Store only reviewed, metadata-free WebP copies in workshop/images/<project>/<id>.webp and matching thumb/<id>.webp. Keep original archives and GPS data outside Git.

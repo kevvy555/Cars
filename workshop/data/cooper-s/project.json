@@ -8,8 +8,22 @@
   },
   "budget": null,
   "expenses": [],
-  "milestones": [],
+  "milestones": [
+    {
+      "id": "CS-M001",
+      "title": "May · dedicated Cooper S shell preparation",
+      "date": "2027-05-01",
+      "notes": "May is reserved for the shell. Blasting and spraying dates depend on what the shell needs."
+    }
+  ],
   "decisions": [],
-  "journal": [],
+  "journal": [
+    {
+      "id": "CS-J001",
+      "title": "Plan shell preparation around the Clubman",
+      "notes": "April survey and May work windows are provisional. Kevin is the proposed welder. No hours assumed before inspection. Major build work waits until the Clubman is finished.",
+      "date": "2026-12-28"
+    }
+  ],
   "references": []
 }

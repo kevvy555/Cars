@@ -1,1 +1,2888 @@
-[]
+[
+  {
+    "id": "CE-001",
+    "title": "Strip the car to its current state",
+    "category": "Dismantling",
+    "status": "Complete",
+    "assigned": [],
+    "dependsOn": [],
+    "parts": [],
+    "notes": "Rear subframe, headlining, rear lights, dashboard and instruments remain fitted. Front panel, both front wings and rear side windows removed.",
+    "stage": "Preparation and strip-down"
+  },
+  {
+    "id": "CE-002",
+    "title": "Make replacement panels forward of the A-panels",
+    "category": "Bodyshell",
+    "status": "Complete",
+    "assigned": [],
+    "dependsOn": [],
+    "parts": [],
+    "notes": "Prepared front panels reported ready to fit. See CE-J002 for the inventory.",
+    "stage": "Preparation and strip-down"
+  },
+  {
+    "id": "CE-003",
+    "title": "Clean the front bodywork and strip rust",
+    "category": "Corrosion protection",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-001"
+    ],
+    "parts": [],
+    "owner": "tammy",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 27,
+      "worker": "tammy",
+      "estimate": 6,
+      "markedDone": false
+    },
+    "hours": 6,
+    "notes": "MiniPlan row 27 · 6 h estimated.",
+    "planned": [
+      "2027-01-04",
+      "2027-01-12"
+    ],
+    "stage": "Preparation and strip-down"
+  },
+  {
+    "id": "CE-004",
+    "title": "Box 1 of 3 · Inspect and classify every part",
+    "category": "Inspection",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-001"
+    ],
+    "parts": [],
+    "owner": "tammy",
+    "notes": "Record box 1, part name, quantity, condition and one decision per part: approve for reuse, restore or replace. Match existing inventory records first. Split batches if condition differs. Link or create separate repair or sourcing jobs and estimate them separately. Review the remaining time allowance after this box.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 57,
+      "worker": "tammy",
+      "estimate": 8,
+      "markedDone": false
+    },
+    "hours": 2.5,
+    "planned": [
+      "2027-02-20",
+      "2027-02-22"
+    ],
+    "stage": "Boxed parts inspection",
+    "estimateBasis": "Provisional share of the 8 h from MiniPlan row 57 across CE-004, CE-109 and CE-110.",
+    "criteria": "Every part in box 1 has a recorded decision. All restoration and replacement items have follow-up work listed."
+  },
+  {
+    "id": "CE-005",
+    "title": "Check stock of the left half-floor and rear side window repair sections",
+    "category": "Inspection",
+    "status": "Complete",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-002"
+    ],
+    "parts": [],
+    "owner": "kevin",
+    "notes": "Kevin confirmed both the complete half-floor and rear side window repair panels are on hand.",
+    "hours": 0,
+    "stage": "Preparation and strip-down"
+  },
+  {
+    "id": "CE-006",
+    "title": "Weld in the left half-floor with both sills",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-005",
+      "CE-027"
+    ],
+    "parts": [
+      {
+        "id": "CE-P007",
+        "quantity": 1
+      }
+    ],
+    "owner": "kevin",
+    "notes": "One assembly. No separate sill purchases required. MiniPlan row 8 · 2 h estimated.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 8,
+      "worker": "kevin",
+      "estimate": 2,
+      "markedDone": false
+    },
+    "hours": 2,
+    "planned": [
+      "2027-02-08",
+      "2027-02-11"
+    ],
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-007",
+    "title": "Replace the right-hand A-post",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-021"
+    ],
+    "parts": [
+      {
+        "id": "CE-P005",
+        "quantity": 1
+      }
+    ],
+    "owner": "kevin",
+    "notes": "MiniPlan allowed time for welding only. Recheck earlier panel work against current replacement scope. MiniPlan row 14 · 2 h estimated.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 14,
+      "worker": "kevin",
+      "estimate": 2,
+      "markedDone": false
+    },
+    "hours": 2,
+    "planned": [
+      "2027-02-22",
+      "2027-02-28"
+    ],
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-008",
+    "title": "Replace the right-hand A-panel",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-007",
+      "CE-022"
+    ],
+    "parts": [
+      {
+        "id": "CE-P004",
+        "quantity": 1
+      }
+    ],
+    "owner": "kevin",
+    "hours": 0,
+    "notes": "Fitting time included in CE-022. Final welding covered by CE-042.",
+    "planned": [
+      "2027-03-10",
+      "2027-03-10"
+    ],
+    "stage": "Front end and window repairs"
+  },
+  {
+    "id": "CE-009",
+    "title": "Fit the replacement front panel",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-001",
+      "CE-002",
+      "CE-022"
+    ],
+    "parts": [
+      {
+        "id": "CE-P001",
+        "quantity": 1
+      }
+    ],
+    "owner": "kevin",
+    "hours": 0,
+    "notes": "Fitting time included in CE-022. Final welding covered by CE-042.",
+    "planned": [
+      "2027-03-11",
+      "2027-03-11"
+    ],
+    "stage": "Front end and window repairs"
+  },
+  {
+    "id": "CE-010",
+    "title": "Fit the new left front wing",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-001",
+      "CE-002",
+      "CE-022"
+    ],
+    "parts": [
+      {
+        "id": "CE-P002",
+        "quantity": 1
+      }
+    ],
+    "owner": "kevin",
+    "hours": 0,
+    "notes": "Fitting time included in CE-022. Final welding covered by CE-042.",
+    "planned": [
+      "2027-03-12",
+      "2027-03-12"
+    ],
+    "stage": "Front end and window repairs"
+  },
+  {
+    "id": "CE-011",
+    "title": "Fit the new right front wing",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-001",
+      "CE-002",
+      "CE-008",
+      "CE-022"
+    ],
+    "parts": [
+      {
+        "id": "CE-P003",
+        "quantity": 1
+      }
+    ],
+    "owner": "kevin",
+    "hours": 0,
+    "notes": "Fitting time included in CE-022. Final welding covered by CE-042.",
+    "planned": [
+      "2027-03-13",
+      "2027-03-13"
+    ],
+    "stage": "Front end and window repairs"
+  },
+  {
+    "id": "CE-012",
+    "title": "Weld in the rear side window repair panels",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-001",
+      "CE-005",
+      "CE-053"
+    ],
+    "parts": [
+      {
+        "id": "CE-P008",
+        "quantity": 1
+      }
+    ],
+    "owner": "kevin",
+    "notes": "The side glass is out. Rear door windows are outside this repair. MiniPlan row 48 · 4 h estimated.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 48,
+      "worker": "kevin",
+      "estimate": 4,
+      "markedDone": false
+    },
+    "hours": 4,
+    "planned": [
+      "2027-03-27",
+      "2027-03-31"
+    ],
+    "stage": "Front end and window repairs"
+  },
+  {
+    "id": "CE-013",
+    "title": "Spray only the body areas that need blue paint",
+    "category": "Paint",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-003",
+      "CE-006",
+      "CE-008",
+      "CE-009",
+      "CE-010",
+      "CE-011",
+      "CE-012",
+      "CE-022",
+      "CE-048"
+    ],
+    "parts": [],
+    "owner": "tammy",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 41,
+      "worker": "kevin",
+      "estimate": 4,
+      "markedDone": false
+    },
+    "hours": 4,
+    "notes": "MiniPlan row 41 · 4 h estimated · previously assigned to Kevin.",
+    "planned": [
+      "2027-08-09",
+      "2027-08-15"
+    ],
+    "stage": "Paint preparation and spraying"
+  },
+  {
+    "id": "CE-014",
+    "title": "Refit the 1100 engine",
+    "category": "Engine",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-013",
+      "CE-055",
+      "CE-060"
+    ],
+    "parts": [
+      {
+        "id": "CE-P012",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P050",
+        "quantity": 1
+      }
+    ],
+    "owner": "kevin",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 52,
+      "worker": "kevin",
+      "estimate": 6,
+      "markedDone": false
+    },
+    "hours": 6,
+    "notes": "MiniPlan row 52 · 6 h estimated.",
+    "planned": [
+      "2027-08-20",
+      "2027-08-22"
+    ],
+    "stage": "Mechanical and electrical assembly"
+  },
+  {
+    "id": "CE-015",
+    "title": "Check inline servo fitment and specify the front disc upgrade",
+    "category": "Brakes",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "owner": "kevin",
+    "notes": "Record the servo choice against CE-D002 before sourcing components. Provisional planning allowance of 2 h. Revise after inspection.",
+    "hours": 2,
+    "estimateBasis": "Draft allowance",
+    "planned": [
+      "2027-06-01",
+      "2027-06-04"
+    ],
+    "criteria": "Confirm the proposed disc and caliper assembly clears the retained 10-inch steel wheels. Record the servo decision and fitment evidence before purchase.",
+    "stage": "Parts and conversion decisions"
+  },
+  {
+    "id": "CE-016",
+    "title": "Fit the uprated front discs, hubs and selected servo",
+    "category": "Brakes",
+    "status": "Blocked",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-015",
+      "CE-013",
+      "CE-056"
+    ],
+    "parts": [
+      {
+        "id": "CE-P009",
+        "quantity": 1
+      }
+    ],
+    "owner": "kevin",
+    "notes": "Confirm availability of the selected components before fitting. MiniPlan row 53 · 4 h estimated. Confirm pipe and hose suitability for the selected conversion.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 53,
+      "worker": "kevin",
+      "estimate": 4,
+      "markedDone": false
+    },
+    "hours": 4,
+    "planned": [
+      "2027-08-23",
+      "2027-08-24"
+    ],
+    "stage": "Mechanical and electrical assembly"
+  },
+  {
+    "id": "CE-017",
+    "title": "Remove the rear subframe",
+    "category": "Rear subframe",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-001"
+    ],
+    "parts": [],
+    "notes": "Already stripped. Remove for inspection only. Provisional planning allowance of 3 h. Revise after inspection.",
+    "hours": 3,
+    "estimateBasis": "Draft allowance",
+    "planned": [
+      "2027-01-04",
+      "2027-01-08"
+    ],
+    "stage": "Rear subframe and brakes"
+  },
+  {
+    "id": "CE-018",
+    "title": "Inspect the rear subframe",
+    "category": "Rear subframe",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-017"
+    ],
+    "parts": [],
+    "notes": "Record findings before planning any repairs. No further stripping planned. Provisional planning allowance of 1 h. Revise after inspection.",
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "planned": [
+      "2027-01-27",
+      "2027-01-27"
+    ],
+    "stage": "Rear subframe and brakes"
+  },
+  {
+    "id": "CE-019",
+    "title": "Remove the existing underseal",
+    "category": "Corrosion protection",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [
+      "CE-017"
+    ],
+    "parts": [],
+    "notes": "Expose the underside for inspection and preparation. Provisional planning allowance of 10 h. Revise after inspection.",
+    "hours": 10,
+    "estimateBasis": "Draft allowance",
+    "planned": [
+      "2027-02-07",
+      "2027-02-19"
+    ],
+    "stage": "Underbody protection"
+  },
+  {
+    "id": "CE-020",
+    "title": "Prepare and repaint the underside",
+    "category": "Paint",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [
+      "CE-019",
+      "CE-006",
+      "CE-003",
+      "CE-028"
+    ],
+    "parts": [],
+    "notes": "Keep underside work separate from localised body spraying. Provisional planning allowance of 6 h. Revise after inspection.",
+    "hours": 6,
+    "estimateBasis": "Draft allowance",
+    "planned": [
+      "2027-04-01",
+      "2027-04-12"
+    ],
+    "stage": "Underbody protection"
+  },
+  {
+    "id": "CE-021",
+    "title": "Check fit of the right A-post and right A-panel",
+    "category": "Inspection",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-001"
+    ],
+    "parts": [],
+    "notes": "Update CE-P004 and CE-P005 ready quantities once checked. Provisional planning allowance of 2 h. Revise after inspection.",
+    "hours": 2,
+    "estimateBasis": "Draft allowance",
+    "planned": [
+      "2027-01-25",
+      "2027-01-26"
+    ],
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-022",
+    "title": "Fit the prepared panels ahead of the A-posts",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-001",
+      "CE-002",
+      "CE-039",
+      "CE-003",
+      "CE-038"
+    ],
+    "parts": [
+      {
+        "id": "CE-P006",
+        "quantity": 1
+      }
+    ],
+    "notes": "The 6 h estimate covers fitting the whole front panel set including CE-008 to CE-011. No extra hours added for those panels. MiniPlan row 30 · 6 h estimated.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 30,
+      "worker": "kevin",
+      "estimate": 6,
+      "markedDone": false
+    },
+    "hours": 6,
+    "planned": [
+      "2027-03-01",
+      "2027-03-09"
+    ],
+    "stage": "Front end and window repairs"
+  },
+  {
+    "id": "CE-023",
+    "title": "Cut out the left floor",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-005"
+    ],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 4,
+      "worker": "kevin",
+      "estimate": 6,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 6,
+    "notes": "MiniPlan row 4 · 6 h estimated.",
+    "planned": [
+      "2027-01-11",
+      "2027-01-21"
+    ],
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-024",
+    "title": "Clean the left door step · Kevin",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-023"
+    ],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 5,
+      "worker": "kevin",
+      "estimate": 1,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 1,
+    "notes": "MiniPlan row 5 · 1 h estimated.",
+    "planned": [
+      "2027-01-22",
+      "2027-01-24"
+    ],
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-025",
+    "title": "Clean the left door step · Tammy",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-023"
+    ],
+    "parts": [],
+    "owner": "tammy",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 5,
+      "worker": "tammy",
+      "estimate": 2,
+      "markedDone": false
+    },
+    "hours": 2,
+    "notes": "MiniPlan row 5 · 2 h estimated.",
+    "planned": [
+      "2027-01-22",
+      "2027-01-25"
+    ],
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-026",
+    "title": "Clean the left floor area",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-023"
+    ],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 6,
+      "worker": "tammy",
+      "estimate": 2,
+      "markedDone": false
+    },
+    "owner": "tammy",
+    "hours": 2,
+    "notes": "MiniPlan row 6 · 2 h estimated.",
+    "planned": [
+      "2027-01-26",
+      "2027-01-28"
+    ],
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-027",
+    "title": "Trial-fit the complete left half-floor",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-024",
+      "CE-025",
+      "CE-026"
+    ],
+    "parts": [],
+    "notes": "Record CE-P007 as ready after checking fit. MiniPlan row 7 · 4 h estimated.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 7,
+      "worker": "kevin",
+      "estimate": 4,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 4,
+    "planned": [
+      "2027-02-01",
+      "2027-02-07"
+    ],
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-028",
+    "title": "Grind the left floor welds",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-006"
+    ],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 9,
+      "worker": "kevin",
+      "estimate": 2,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 2,
+    "notes": "MiniPlan row 9 · 2 h estimated.",
+    "planned": [
+      "2027-02-12",
+      "2027-02-14"
+    ],
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-029",
+    "title": "Previous right pillar panel fitting",
+    "category": "Bodyshell",
+    "status": "Complete",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "notes": "Earlier fitting only. Right A-post replacement remains open. MiniPlan row 11 · 4 h estimated · marked done.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 11,
+      "worker": "kevin",
+      "estimate": 4,
+      "markedDone": true
+    },
+    "owner": "kevin",
+    "hours": 0,
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-030",
+    "title": "Previous right pillar clean-up",
+    "category": "Bodyshell",
+    "status": "Complete",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 12,
+      "worker": "tammy",
+      "estimate": 2,
+      "markedDone": true
+    },
+    "owner": "tammy",
+    "hours": 0,
+    "notes": "MiniPlan row 12 · 2 h estimated · marked done.",
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-031",
+    "title": "Previous right pillar grinding",
+    "category": "Bodyshell",
+    "status": "Complete",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 13,
+      "worker": "kevin",
+      "estimate": 2,
+      "markedDone": true
+    },
+    "owner": "kevin",
+    "hours": 0,
+    "notes": "MiniPlan row 13 · 2 h estimated · marked done.",
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-032",
+    "title": "Right floor · Remove filler",
+    "category": "Bodyshell",
+    "status": "Complete",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 16,
+      "worker": "tammy",
+      "estimate": 2,
+      "markedDone": true
+    },
+    "owner": "tammy",
+    "hours": 0,
+    "notes": "MiniPlan row 16 · 2 h estimated · marked done.",
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-033",
+    "title": "Right floor · Fit panel",
+    "category": "Bodyshell",
+    "status": "Complete",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 17,
+      "worker": "kevin",
+      "estimate": 2,
+      "markedDone": true
+    },
+    "owner": "kevin",
+    "hours": 0,
+    "notes": "MiniPlan row 17 · 2 h estimated · marked done.",
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-034",
+    "title": "Right floor · Grind welds",
+    "category": "Bodyshell",
+    "status": "Complete",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 18,
+      "worker": "kevin",
+      "estimate": 2,
+      "markedDone": true
+    },
+    "owner": "kevin",
+    "hours": 0,
+    "notes": "MiniPlan row 18 · 2 h estimated · marked done.",
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-035",
+    "title": "Right floor · Weld in panel",
+    "category": "Bodyshell",
+    "status": "Complete",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 19,
+      "worker": "kevin",
+      "estimate": 2,
+      "markedDone": true
+    },
+    "owner": "kevin",
+    "hours": 0,
+    "notes": "MiniPlan row 19 · 2 h estimated · marked done.",
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-036",
+    "title": "Clean the left front pillar",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "notes": "Left front pillar work confirmed. MiniPlan row 21 · 4 h estimated.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 21,
+      "worker": "tammy",
+      "estimate": 4,
+      "markedDone": false
+    },
+    "owner": "tammy",
+    "hours": 4,
+    "planned": [
+      "2027-01-29",
+      "2027-01-31"
+    ],
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-037",
+    "title": "Weld the left front pillar",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-036"
+    ],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 22,
+      "worker": "kevin",
+      "estimate": 2,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 2,
+    "notes": "MiniPlan row 22 · 2 h estimated.",
+    "planned": [
+      "2027-02-15",
+      "2027-02-18"
+    ],
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-038",
+    "title": "Grind the left front pillar welds",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-037"
+    ],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 23,
+      "worker": "kevin",
+      "estimate": 2,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 2,
+    "notes": "MiniPlan row 23 · 2 h estimated.",
+    "planned": [
+      "2027-02-19",
+      "2027-02-21"
+    ],
+    "stage": "Floor and pillars"
+  },
+  {
+    "id": "CE-039",
+    "title": "Clean under the front wings",
+    "category": "Corrosion protection",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-001"
+    ],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 26,
+      "worker": "tammy",
+      "estimate": 6,
+      "markedDone": false
+    },
+    "owner": "tammy",
+    "hours": 6,
+    "notes": "MiniPlan row 26 · 6 h estimated.",
+    "planned": [
+      "2027-01-13",
+      "2027-01-21"
+    ],
+    "stage": "Preparation and strip-down"
+  },
+  {
+    "id": "CE-040",
+    "title": "Remove the old front panel",
+    "category": "Dismantling",
+    "status": "Complete",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 28,
+      "worker": "kevin",
+      "estimate": 2,
+      "markedDone": true
+    },
+    "owner": "kevin",
+    "hours": 0,
+    "notes": "MiniPlan row 28 · 2 h estimated · marked done.",
+    "stage": "Preparation and strip-down"
+  },
+  {
+    "id": "CE-041",
+    "title": "Weld in the front support",
+    "category": "Bodyshell",
+    "status": "Complete",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 29,
+      "worker": "kevin",
+      "estimate": 1,
+      "markedDone": true
+    },
+    "owner": "kevin",
+    "hours": 0,
+    "notes": "MiniPlan row 29 · 1 h estimated · marked done.",
+    "stage": "Preparation and strip-down"
+  },
+  {
+    "id": "CE-042",
+    "title": "Weld the wings, required A-panel and front end",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-008",
+      "CE-009",
+      "CE-010",
+      "CE-011"
+    ],
+    "parts": [],
+    "notes": "Only the right A-panel currently requires replacement. MiniPlan row 31 · 4 h estimated.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 31,
+      "worker": "kevin",
+      "estimate": 4,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 4,
+    "planned": [
+      "2027-03-14",
+      "2027-03-20"
+    ],
+    "stage": "Front end and window repairs"
+  },
+  {
+    "id": "CE-043",
+    "title": "Clean front subframe components",
+    "category": "Front subframe",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "notes": "Provisional share of the revised 10 h front subframe total. Original MiniPlan estimate 8 h.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 33,
+      "worker": "kevin",
+      "estimate": 8,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 2,
+    "estimateBasis": "CE-D005",
+    "planned": [
+      "2027-04-01",
+      "2027-04-04"
+    ],
+    "stage": "Front subframe and mechanical checks"
+  },
+  {
+    "id": "CE-044",
+    "title": "Clean and assess the front subframe",
+    "category": "Front subframe",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 34,
+      "worker": "kevin",
+      "estimate": 6,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 2,
+    "notes": "Provisional share of the revised 10 h front subframe total. Original MiniPlan estimate 6 h.",
+    "estimateBasis": "CE-D005",
+    "planned": [
+      "2027-04-05",
+      "2027-04-08"
+    ],
+    "stage": "Front subframe and mechanical checks"
+  },
+  {
+    "id": "CE-045",
+    "title": "Assemble the front subframe with retained suspension",
+    "category": "Front subframe",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-043",
+      "CE-044",
+      "CE-064"
+    ],
+    "parts": [
+      {
+        "id": "CE-P013",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P014",
+        "quantity": 1
+      }
+    ],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 35,
+      "worker": "kevin",
+      "estimate": 8,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 3,
+    "notes": "Provisional share of the revised 10 h front subframe total. Original MiniPlan estimate 8 h.",
+    "estimateBasis": "CE-D005",
+    "planned": [
+      "2027-04-11",
+      "2027-04-16"
+    ],
+    "stage": "Front subframe and mechanical checks"
+  },
+  {
+    "id": "CE-046",
+    "title": "Sand the areas to be painted",
+    "category": "Paint",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-028",
+      "CE-042",
+      "CE-012",
+      "CE-047"
+    ],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 38,
+      "worker": "tammy",
+      "estimate": 10,
+      "markedDone": false
+    },
+    "owner": "tammy",
+    "hours": 10,
+    "notes": "MiniPlan row 38 · 10 h estimated.",
+    "planned": [
+      "2027-06-07",
+      "2027-06-27"
+    ],
+    "stage": "Paint preparation and spraying"
+  },
+  {
+    "id": "CE-047",
+    "title": "Fill repaired body areas as needed",
+    "category": "Paint",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-028",
+      "CE-042",
+      "CE-012",
+      "CE-075",
+      "CE-076"
+    ],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 39,
+      "worker": "tammy",
+      "estimate": 2,
+      "markedDone": false
+    },
+    "owner": "tammy",
+    "hours": 2,
+    "notes": "MiniPlan row 39 · 2 h estimated.",
+    "planned": [
+      "2027-06-01",
+      "2027-06-06"
+    ],
+    "stage": "Paint preparation and spraying"
+  },
+  {
+    "id": "CE-048",
+    "title": "Undercoat the affected areas",
+    "category": "Paint",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-049"
+    ],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 40,
+      "worker": "kevin",
+      "estimate": 4,
+      "markedDone": false
+    },
+    "owner": "tammy",
+    "hours": 4,
+    "notes": "MiniPlan row 40 · 4 h estimated · previously assigned to Kevin.",
+    "planned": [
+      "2027-08-02",
+      "2027-08-08"
+    ],
+    "stage": "Paint preparation and spraying"
+  },
+  {
+    "id": "CE-049",
+    "title": "Mask areas for localised spraying",
+    "category": "Paint",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-046"
+    ],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 42,
+      "worker": "tammy",
+      "estimate": 4,
+      "markedDone": false
+    },
+    "owner": "tammy",
+    "hours": 4,
+    "notes": "MiniPlan row 42 · 4 h estimated.",
+    "planned": [
+      "2027-07-26",
+      "2027-07-31"
+    ],
+    "stage": "Paint preparation and spraying"
+  },
+  {
+    "id": "CE-050",
+    "title": "Apply underseal",
+    "category": "Corrosion protection",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-020"
+    ],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 43,
+      "worker": "tammy",
+      "estimate": 4,
+      "markedDone": false
+    },
+    "owner": "tammy",
+    "hours": 4,
+    "notes": "MiniPlan row 43 · 4 h estimated.",
+    "planned": [
+      "2027-04-13",
+      "2027-04-20"
+    ],
+    "stage": "Underbody protection"
+  },
+  {
+    "id": "CE-051",
+    "title": "Remove left rear side glass",
+    "category": "Dismantling",
+    "status": "Complete",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 45,
+      "worker": "kevin",
+      "estimate": 2,
+      "markedDone": true
+    },
+    "owner": "kevin",
+    "hours": 0,
+    "notes": "MiniPlan row 45 · 2 h estimated · marked done.",
+    "stage": "Preparation and strip-down"
+  },
+  {
+    "id": "CE-052",
+    "title": "Clean the rear side window openings",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-001"
+    ],
+    "parts": [],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 46,
+      "worker": "tammy",
+      "estimate": 4,
+      "markedDone": false
+    },
+    "owner": "tammy",
+    "hours": 4,
+    "notes": "MiniPlan row 46 · 4 h estimated.",
+    "planned": [
+      "2027-02-01",
+      "2027-02-06"
+    ],
+    "stage": "Front end and window repairs"
+  },
+  {
+    "id": "CE-053",
+    "title": "Trial-fit rear side window repair panels",
+    "category": "Bodyshell",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-052",
+      "CE-005"
+    ],
+    "parts": [],
+    "notes": "Record CE-P008 as ready once fit is checked. MiniPlan row 47 · 4 h estimated.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 47,
+      "worker": "kevin",
+      "estimate": 4,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 4,
+    "planned": [
+      "2027-03-21",
+      "2027-03-26"
+    ],
+    "stage": "Front end and window repairs"
+  },
+  {
+    "id": "CE-054",
+    "title": "Refit existing rear side glass with new rubbers",
+    "category": "Glass and seals",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-013"
+    ],
+    "parts": [
+      {
+        "id": "CE-P028",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P029",
+        "quantity": 1
+      }
+    ],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 49,
+      "worker": "kevin",
+      "estimate": 2,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 2,
+    "notes": "MiniPlan row 49 · 2 h estimated.",
+    "planned": [
+      "2027-09-04",
+      "2027-09-04"
+    ],
+    "stage": "Glass, interior and exterior refit"
+  },
+  {
+    "id": "CE-055",
+    "title": "Refit the front subframe",
+    "category": "Front subframe",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-045",
+      "CE-050",
+      "CE-061"
+    ],
+    "parts": [],
+    "notes": "Provisional share of the revised 10 h front subframe total. Original MiniPlan estimate 6 h.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 51,
+      "worker": "kevin",
+      "estimate": 6,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 2,
+    "estimateBasis": "CE-D005",
+    "planned": [
+      "2027-07-01",
+      "2027-07-07"
+    ],
+    "stage": "Subframe refitting"
+  },
+  {
+    "id": "CE-057",
+    "title": "Refit the interior",
+    "category": "Interior",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-013",
+      "CE-069",
+      "CE-072",
+      "CE-074",
+      "CE-079"
+    ],
+    "parts": [
+      {
+        "id": "CE-P026",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P027",
+        "quantity": 1
+      }
+    ],
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 54,
+      "worker": "kevin",
+      "estimate": 4,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 4,
+    "notes": "MiniPlan row 54 · 4 h estimated. Fit the new soundproofing before laying the existing carpets. Refit the seats, seat belts, door cards, checked rear side panels, steering wheel and removed fittings. Retain the headlining and dashboard in place.",
+    "planned": [
+      "2027-09-06",
+      "2027-09-07"
+    ],
+    "stage": "Glass, interior and exterior refit"
+  },
+  {
+    "id": "CE-058",
+    "title": "Refit removed lights",
+    "category": "Lighting",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-013",
+      "CE-083"
+    ],
+    "parts": [
+      {
+        "id": "CE-P042",
+        "quantity": 1
+      }
+    ],
+    "notes": "Rear lights remain fitted. MiniPlan row 55 · 4 h estimated. Include number plate lights in the existing lighting allowance.",
+    "source": {
+      "file": "MiniPlan.csv",
+      "row": 55,
+      "worker": "kevin",
+      "estimate": 4,
+      "markedDone": false
+    },
+    "owner": "kevin",
+    "hours": 4,
+    "planned": [
+      "2027-09-01",
+      "2027-09-02"
+    ],
+    "stage": "Glass, interior and exterior refit"
+  },
+  {
+    "id": "CE-056",
+    "title": "Buy the front disc conversion components",
+    "category": "Brakes",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-015",
+      "CE-098",
+      "CE-099",
+      "CE-100"
+    ],
+    "parts": [],
+    "owner": "kevin",
+    "notes": "Confirm kit contents and fitment first. Update CE-P009 on receipt. Provisional planning allowance of 1 h. Revise after inspection. Confirm the hub, driveshaft and CV requirements before placing an order.",
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "planned": [
+      "2027-06-08",
+      "2027-06-14"
+    ],
+    "stage": "Parts and conversion decisions"
+  },
+  {
+    "id": "CE-059",
+    "title": "Check restored rear suspension",
+    "category": "Rear suspension",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-017"
+    ],
+    "parts": [],
+    "owner": "kevin",
+    "notes": "Already restored. Record any issues before refitting. Provisional planning allowance of 1 h. Revise after inspection.",
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "planned": [
+      "2027-01-30",
+      "2027-01-31"
+    ],
+    "stage": "Rear subframe and brakes"
+  },
+  {
+    "id": "CE-060",
+    "title": "Rebuild the 1100 engine",
+    "category": "Engine",
+    "status": "Complete",
+    "assigned": [],
+    "dependsOn": [],
+    "parts": [],
+    "notes": "Kevin confirmed the rebuild is complete.",
+    "stage": "Front subframe and mechanical checks"
+  },
+  {
+    "id": "CE-061",
+    "title": "Inspect the steering rack",
+    "category": "Steering",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "owner": "kevin",
+    "notes": "Expected to be serviceable. Confirm before reuse. Provisional planning allowance of 1 h. Revise after inspection.",
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "planned": [
+      "2027-04-17",
+      "2027-04-18"
+    ],
+    "stage": "Front subframe and mechanical checks"
+  },
+  {
+    "id": "CE-062",
+    "title": "Check the fuel lines",
+    "category": "Fuel",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "owner": "kevin",
+    "notes": "Tank reported good. No replacement lines ordered. Provisional planning allowance of 1 h. Revise after inspection.",
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "planned": [
+      "2027-04-19",
+      "2027-04-20"
+    ],
+    "stage": "Front subframe and mechanical checks"
+  },
+  {
+    "id": "CE-063",
+    "title": "Check manifold compatibility and buy the remaining exhaust system",
+    "category": "Exhaust",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [],
+    "parts": [],
+    "owner": "kevin",
+    "notes": "Manifold already held. Update CE-P010 and CE-P011 when ready. Provisional planning allowance of 1 h. Revise after inspection.",
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "planned": [
+      "2027-06-15",
+      "2027-06-21"
+    ],
+    "stage": "Parts and conversion decisions"
+  },
+  {
+    "id": "CE-064",
+    "title": "Check retained front suspension and subframe before assembly",
+    "category": "Front suspension",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-043",
+      "CE-044"
+    ],
+    "parts": [],
+    "owner": "kevin",
+    "notes": "Provisional share of the revised 10 h front subframe total. Record any repairs and update CE-P013 and CE-P014 when ready.",
+    "hours": 1,
+    "estimateBasis": "CE-D005",
+    "planned": [
+      "2027-04-09",
+      "2027-04-10"
+    ],
+    "stage": "Front subframe and mechanical checks"
+  },
+  {
+    "id": "CE-065",
+    "title": "Fit the new exhaust to the existing manifold",
+    "category": "Exhaust",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-063",
+      "CE-014"
+    ],
+    "parts": [
+      {
+        "id": "CE-P010",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P011",
+        "quantity": 1
+      }
+    ],
+    "owner": "kevin",
+    "hours": 2,
+    "estimateBasis": "Draft allowance",
+    "notes": " Provisional planning allowance of 2 h. Revise after inspection.",
+    "planned": [
+      "2027-08-26",
+      "2027-08-26"
+    ],
+    "stage": "Mechanical and electrical assembly"
+  },
+  {
+    "id": "CE-066",
+    "title": "Refit the inspected rear subframe",
+    "category": "Rear subframe",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "dependsOn": [
+      "CE-018",
+      "CE-059",
+      "CE-050",
+      "CE-096",
+      "CE-097"
+    ],
+    "parts": [
+      {
+        "id": "CE-P015",
+        "quantity": 1
+      }
+    ],
+    "owner": "kevin",
+    "notes": "Confirm suspension condition before refitting. Provisional planning allowance of 3 h. Revise after inspection.",
+    "hours": 3,
+    "estimateBasis": "Draft allowance",
+    "planned": [
+      "2027-07-08",
+      "2027-07-14"
+    ],
+    "stage": "Subframe refitting"
+  },
+  {
+    "id": "CE-067",
+    "title": "Decide whether to replace the wiring loom",
+    "category": "Electrical",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [],
+    "parts": [],
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "notes": "Record the choice in CE-D008. Link only the selected loom to CE-069 and confirm it is ready before fitting. Draft estimate of 1 h.",
+    "planned": [
+      "2027-06-22",
+      "2027-06-24"
+    ],
+    "stage": "Parts and conversion decisions"
+  },
+  {
+    "id": "CE-068",
+    "title": "Check coolant hoses for reuse",
+    "category": "Cooling",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [],
+    "parts": [],
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "notes": "Update CE-P021 after inspection. Only source replacements if required. Draft estimate of 1 h.",
+    "planned": [
+      "2027-06-25",
+      "2027-06-27"
+    ],
+    "stage": "Parts and conversion decisions"
+  },
+  {
+    "id": "CE-069",
+    "title": "Fit the selected loom and reconnect the original electrics",
+    "category": "Electrical",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-013",
+      "CE-067",
+      "CE-101"
+    ],
+    "parts": [],
+    "hours": 6,
+    "estimateBasis": "Draft allowance",
+    "notes": "Retain original fuse box and configuration. Light fitting is covered by CE-058. Draft estimate of 6 h.",
+    "planned": [
+      "2027-08-17",
+      "2027-08-19"
+    ],
+    "stage": "Mechanical and electrical assembly"
+  },
+  {
+    "id": "CE-070",
+    "title": "Buy a new battery for reassembly",
+    "category": "Electrical",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-013"
+    ],
+    "parts": [],
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "notes": "Update CE-P019 when received. Draft estimate of 1 h.",
+    "planned": [
+      "2027-08-16",
+      "2027-08-16"
+    ],
+    "stage": "Mechanical and electrical assembly"
+  },
+  {
+    "id": "CE-071",
+    "title": "Refit the radiator and coolant hoses",
+    "category": "Cooling",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-014",
+      "CE-068"
+    ],
+    "parts": [
+      {
+        "id": "CE-P021",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P022",
+        "quantity": 1
+      }
+    ],
+    "hours": 2,
+    "estimateBasis": "Draft allowance",
+    "notes": "Water pump already replaced. Draft estimate of 2 h.",
+    "planned": [
+      "2027-08-27",
+      "2027-08-27"
+    ],
+    "stage": "Mechanical and electrical assembly"
+  },
+  {
+    "id": "CE-072",
+    "title": "Refit the heater, controls and ducting",
+    "category": "Heating",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-013"
+    ],
+    "parts": [
+      {
+        "id": "CE-P023",
+        "quantity": 1
+      }
+    ],
+    "hours": 2,
+    "estimateBasis": "Draft allowance",
+    "notes": "No matrix work planned. Excluded from the general interior allowance. Draft estimate of 2 h.",
+    "planned": [
+      "2027-08-28",
+      "2027-08-28"
+    ],
+    "stage": "Mechanical and electrical assembly"
+  },
+  {
+    "id": "CE-073",
+    "title": "Fit battery and check electrical operation",
+    "category": "Electrical",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-014",
+      "CE-058",
+      "CE-069",
+      "CE-070",
+      "CE-072",
+      "CE-103"
+    ],
+    "parts": [
+      {
+        "id": "CE-P019",
+        "quantity": 1
+      }
+    ],
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "notes": "Check lights, switches, instruments and heater fan during commissioning. Draft estimate of 1 h.",
+    "planned": [
+      "2027-09-08",
+      "2027-09-08"
+    ],
+    "stage": "Mechanical and electrical assembly"
+  },
+  {
+    "id": "CE-074",
+    "title": "Inspect the rear interior side panels",
+    "category": "Interior",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "status": "Not started",
+    "dependsOn": [
+      "CE-001"
+    ],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Record condition against CE-P027. Mark ready if serviceable or record what needs attention before refitting. Provisional half-hour inspection only.",
+    "planned": [
+      "2027-03-20",
+      "2027-03-20"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-075",
+    "title": "Inspect both rear barn doors for repairs",
+    "category": "Doors",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [
+      "CE-001"
+    ],
+    "parts": [],
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "notes": "Record findings on CE-P030. Flag repairs before paint preparation.",
+    "planned": [
+      "2027-03-03",
+      "2027-03-03"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-076",
+    "title": "Check front and rear door hinges",
+    "category": "Doors",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [
+      "CE-001"
+    ],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Record wear and suitability for refitting on CE-P031.",
+    "planned": [
+      "2027-03-04",
+      "2027-03-04"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-077",
+    "title": "Check front window seals and channels",
+    "category": "Glass and seals",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [
+      "CE-001"
+    ],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Update CE-P032 before sourcing any replacements.",
+    "planned": [
+      "2027-03-05",
+      "2027-03-05"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-078",
+    "title": "Check windscreen wipers and washers",
+    "category": "Electrical",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [
+      "CE-001"
+    ],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Inspect removed components and update CE-P033. Verify operation after refitting.",
+    "planned": [
+      "2027-03-06",
+      "2027-03-06"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-079",
+    "title": "Refit doors, hardware, window mechanisms and seals",
+    "category": "Doors",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-013",
+      "CE-075",
+      "CE-076",
+      "CE-077"
+    ],
+    "parts": [
+      {
+        "id": "CE-P030",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P031",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P032",
+        "quantity": 1
+      }
+    ],
+    "hours": 4,
+    "estimateBasis": "Draft allowance",
+    "notes": "Reuse the front doors, handles, locks, winders, perimeter seals and barn door glass and rubbers. Check door alignment and operation.",
+    "planned": [
+      "2027-08-30",
+      "2027-08-31"
+    ],
+    "stage": "Glass, interior and exterior refit"
+  },
+  {
+    "id": "CE-080",
+    "title": "Refit windscreen, rubber and locking strip",
+    "category": "Glass and seals",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-013"
+    ],
+    "parts": [
+      {
+        "id": "CE-P034",
+        "quantity": 1
+      }
+    ],
+    "hours": 2,
+    "estimateBasis": "Draft allowance",
+    "notes": "Reuse all three.",
+    "planned": [
+      "2027-09-03",
+      "2027-09-03"
+    ],
+    "stage": "Glass, interior and exterior refit"
+  },
+  {
+    "id": "CE-081",
+    "title": "Refit and test wipers and washers",
+    "category": "Electrical",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-078",
+      "CE-080",
+      "CE-073"
+    ],
+    "parts": [
+      {
+        "id": "CE-P033",
+        "quantity": 1
+      }
+    ],
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "notes": "Confirm operation with the electrics connected.",
+    "planned": [
+      "2027-09-09",
+      "2027-09-09"
+    ],
+    "stage": "Glass, interior and exterior refit"
+  },
+  {
+    "id": "CE-082",
+    "title": "Check grille, exterior mirrors, badges and lettering",
+    "category": "Exterior trim",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [],
+    "parts": [],
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "notes": "Update CE-P038 to CE-P040 before sourcing anything.",
+    "planned": [
+      "2027-03-10",
+      "2027-03-10"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-083",
+    "title": "Check number plates and number plate lights",
+    "category": "Lighting",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Check condition and operation. Update CE-P041 and CE-P042.",
+    "planned": [
+      "2027-03-11",
+      "2027-03-11"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-084",
+    "title": "Arrange re-chroming of the front bumper, rear bumpers and headlamp surrounds",
+    "category": "Exterior trim",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [],
+    "parts": [],
+    "hours": 1.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Request a quote and turnaround for the front bumper, rear bumpers and headlamp surrounds. Allowance covers coordination only.",
+    "planned": [
+      "2027-03-12",
+      "2027-03-12"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-085",
+    "title": "Check returned chrome and confirm readiness for refitting",
+    "category": "Exterior trim",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [
+      "CE-084"
+    ],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "On return, check CE-P035 to CE-P037 and record the finish and readiness.",
+    "planned": [
+      "2027-07-15",
+      "2027-07-15"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-086",
+    "title": "Source replacement side mouldings and wheel arch trims",
+    "category": "Exterior trim",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Check kit coverage and overlap before ordering. Update CE-P043 and CE-P044 when received.",
+    "planned": [
+      "2027-03-15",
+      "2027-03-15"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-087",
+    "title": "Refit the re-chromed bumpers and headlamp surrounds",
+    "category": "Exterior trim",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-013",
+      "CE-058",
+      "CE-085"
+    ],
+    "parts": [
+      {
+        "id": "CE-P035",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P036",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P037",
+        "quantity": 1
+      }
+    ],
+    "hours": 2,
+    "estimateBasis": "Draft allowance",
+    "notes": "Fit after spraying and light refitting.",
+    "planned": [
+      "2027-09-10",
+      "2027-09-10"
+    ],
+    "stage": "Glass, interior and exterior refit"
+  },
+  {
+    "id": "CE-088",
+    "title": "Fit replacement side mouldings and wheel arch trims",
+    "category": "Exterior trim",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-013",
+      "CE-079",
+      "CE-086"
+    ],
+    "parts": [
+      {
+        "id": "CE-P043",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P044",
+        "quantity": 1
+      }
+    ],
+    "hours": 3,
+    "estimateBasis": "Draft allowance",
+    "notes": "Fit once the doors are back on.",
+    "planned": [
+      "2027-09-11",
+      "2027-09-11"
+    ],
+    "stage": "Glass, interior and exterior refit"
+  },
+  {
+    "id": "CE-089",
+    "title": "Refit grille, exterior mirrors, badges, lettering and plates",
+    "category": "Exterior trim",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-013",
+      "CE-079",
+      "CE-082",
+      "CE-083"
+    ],
+    "parts": [
+      {
+        "id": "CE-P038",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P039",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P040",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P041",
+        "quantity": 1
+      }
+    ],
+    "hours": 1.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Resolve inspection findings before refitting.",
+    "planned": [
+      "2027-09-12",
+      "2027-09-12"
+    ],
+    "stage": "Glass, interior and exterior refit"
+  },
+  {
+    "id": "CE-090",
+    "title": "Check the spare wheel",
+    "category": "Wheels and tyres",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Confirm presence and condition before adding any refurbishment or purchase.",
+    "planned": [
+      "2027-03-16",
+      "2027-03-16"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-091",
+    "title": "Check the spare tyre",
+    "category": "Wheels and tyres",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Record whether replacement is needed separately from the four road tyres.",
+    "planned": [
+      "2027-03-17",
+      "2027-03-17"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-092",
+    "title": "Check the jack and wheel brace",
+    "category": "Wheels and tyres",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Both are present. Record their condition against CE-P049.",
+    "planned": [
+      "2027-03-18",
+      "2027-03-18"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-093",
+    "title": "Arrange full refurbishment of four 10-inch steel wheels",
+    "category": "Wheels and tyres",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "owner": "tammy",
+    "dependsOn": [],
+    "parts": [],
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "notes": "Confirm finish, method, cost and turnaround. Record wheel details for CE-015. Update CE-P045 on return. Time covers coordination only.",
+    "planned": [
+      "2027-03-19",
+      "2027-03-19"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-094",
+    "title": "Buy four road tyres and arrange fitting and balancing",
+    "category": "Wheels and tyres",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-093"
+    ],
+    "parts": [
+      {
+        "id": "CE-P045",
+        "quantity": 4
+      }
+    ],
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "notes": "Confirm the tyre specification before ordering. Update CE-P046 on receipt. Excludes fitting labour.",
+    "planned": [
+      "2027-07-17",
+      "2027-07-18"
+    ],
+    "stage": "Trim, doors and wheel preparation"
+  },
+  {
+    "id": "CE-095",
+    "title": "Refit refurbished wheels with retained nuts and caps",
+    "category": "Wheels and tyres",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-016",
+      "CE-066",
+      "CE-094",
+      "CE-104"
+    ],
+    "parts": [
+      {
+        "id": "CE-P045",
+        "quantity": 4
+      },
+      {
+        "id": "CE-P046",
+        "quantity": 4
+      },
+      {
+        "id": "CE-P047",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P048",
+        "quantity": 1
+      }
+    ],
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "notes": "Use the existing nuts and caps. Confirm fit after the disc conversion.",
+    "planned": [
+      "2027-09-13",
+      "2027-09-13"
+    ],
+    "stage": "Mechanical and electrical assembly"
+  },
+  {
+    "id": "CE-096",
+    "title": "Inspect rear brakes with the rear subframe out",
+    "category": "Brakes",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-017"
+    ],
+    "parts": [],
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "notes": "Record findings on CE-P057 before refitting. Add repairs only if needed.",
+    "planned": [
+      "2027-01-09",
+      "2027-01-09"
+    ],
+    "stage": "Rear subframe and brakes"
+  },
+  {
+    "id": "CE-097",
+    "title": "Check handbrake cables",
+    "category": "Brakes",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-017"
+    ],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Record condition on CE-P058.",
+    "planned": [
+      "2027-01-10",
+      "2027-01-10"
+    ],
+    "stage": "Rear subframe and brakes"
+  },
+  {
+    "id": "CE-098",
+    "title": "Inspect brake pipes",
+    "category": "Brakes",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-017"
+    ],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Record findings on CE-P055 before ordering any replacements.",
+    "planned": [
+      "2027-01-28",
+      "2027-01-28"
+    ],
+    "stage": "Rear subframe and brakes"
+  },
+  {
+    "id": "CE-099",
+    "title": "Inspect brake hoses",
+    "category": "Brakes",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-017"
+    ],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Record findings on CE-P056 before ordering any replacements.",
+    "planned": [
+      "2027-01-29",
+      "2027-01-29"
+    ],
+    "stage": "Rear subframe and brakes"
+  },
+  {
+    "id": "CE-100",
+    "title": "Confirm driveshaft and CV compatibility with the proposed hubs",
+    "category": "Driveshafts and hubs",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-015"
+    ],
+    "parts": [],
+    "hours": 2,
+    "estimateBasis": "Draft allowance",
+    "notes": "Record the chosen hub specification and compatibility evidence for CE-P054. Confirm any replacements and check kit contents before ordering.",
+    "planned": [
+      "2027-06-05",
+      "2027-06-07"
+    ],
+    "stage": "Parts and conversion decisions"
+  },
+  {
+    "id": "CE-101",
+    "title": "Review electronic ignition against the existing points system",
+    "category": "Electrical",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-067"
+    ],
+    "parts": [],
+    "hours": 1,
+    "estimateBasis": "Draft allowance",
+    "notes": "Record decision CE-D009. Add procurement and installation only if confirmed.",
+    "planned": [
+      "2027-06-28",
+      "2027-06-30"
+    ],
+    "stage": "Parts and conversion decisions"
+  },
+  {
+    "id": "CE-102",
+    "title": "Source engine oil for commissioning",
+    "category": "Engine",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Confirm quantity and price for CE-P059. Only oil is in the current consumables budget.",
+    "planned": [
+      "2027-07-15",
+      "2027-07-16"
+    ],
+    "stage": "Parts and conversion decisions"
+  },
+  {
+    "id": "CE-103",
+    "title": "Refit the fuel system and working carburettor",
+    "category": "Fuel",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-014",
+      "CE-062"
+    ],
+    "parts": [
+      {
+        "id": "CE-P017",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P018",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P052",
+        "quantity": 1
+      },
+      {
+        "id": "CE-P053",
+        "quantity": 1
+      }
+    ],
+    "hours": 2,
+    "estimateBasis": "Draft allowance",
+    "notes": "Retain the serviceable pump. No carburettor overhaul planned unless testing identifies a problem.",
+    "planned": [
+      "2027-08-29",
+      "2027-08-29"
+    ],
+    "stage": "Mechanical and electrical assembly"
+  },
+  {
+    "id": "CE-104",
+    "title": "Refit compatible driveshafts and CV joints",
+    "category": "Driveshafts and hubs",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-014",
+      "CE-016",
+      "CE-100"
+    ],
+    "parts": [
+      {
+        "id": "CE-P054",
+        "quantity": 1
+      }
+    ],
+    "hours": 2,
+    "estimateBasis": "Draft allowance",
+    "notes": "If the original parts are incompatible, update the linked parts and add the sourcing work before refitting.",
+    "planned": [
+      "2027-08-25",
+      "2027-08-25"
+    ],
+    "stage": "Mechanical and electrical assembly"
+  },
+  {
+    "id": "CE-105",
+    "title": "Complete commissioning and pre-MOT checks",
+    "category": "Commissioning",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-057",
+      "CE-065",
+      "CE-071",
+      "CE-073",
+      "CE-081",
+      "CE-087",
+      "CE-088",
+      "CE-089",
+      "CE-095",
+      "CE-101",
+      "CE-102",
+      "CE-103",
+      "CE-104",
+      "CE-054"
+    ],
+    "parts": [
+      {
+        "id": "CE-P059",
+        "quantity": 1
+      }
+    ],
+    "hours": 4,
+    "estimateBasis": "Draft allowance",
+    "notes": "Record start-up and functional inspection results, including brakes, steering, drivetrain, fuel, cooling, electrics, glazing and restraints. Resolve defects before presenting for MOT.",
+    "criteria": "Record functional results and close pre-MOT defects. Confirm all required fluids are accounted for independently of the oil-only budget.",
+    "planned": [
+      "2027-09-15",
+      "2027-09-19"
+    ],
+    "stage": "Commissioning and MOT"
+  },
+  {
+    "id": "CE-106",
+    "title": "Book the Clubman MOT",
+    "category": "Documentation",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Aim for 21 September. Record the confirmed slot once booked.",
+    "planned": [
+      "2027-08-02",
+      "2027-08-02"
+    ],
+    "stage": "Commissioning and MOT"
+  },
+  {
+    "id": "CE-107",
+    "title": "Present the Clubman for MOT and record the result",
+    "category": "Commissioning",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-105",
+      "CE-106"
+    ],
+    "parts": [],
+    "hours": 2,
+    "estimateBasis": "Draft allowance",
+    "notes": "Proposed date only. Record the outcome and create any repair and retest jobs needed.",
+    "planned": [
+      "2027-09-21",
+      "2027-09-21"
+    ],
+    "stage": "Commissioning and MOT"
+  },
+  {
+    "id": "CE-108",
+    "title": "Confirm return to the road",
+    "category": "Commissioning",
+    "status": "Not started",
+    "assigned": [
+      "kevin"
+    ],
+    "owner": "kevin",
+    "dependsOn": [
+      "CE-107"
+    ],
+    "parts": [],
+    "hours": 0.5,
+    "estimateBasis": "Draft allowance",
+    "notes": "Record the actual date only after a passing MOT, resolution of outstanding roadworthiness issues and confirmation the car is ready.",
+    "criteria": "MOT pass recorded, required repairs closed and road readiness confirmed.",
+    "planned": [
+      "2027-09-30",
+      "2027-09-30"
+    ],
+    "stage": "Commissioning and MOT"
+  },
+  {
+    "id": "CE-109",
+    "title": "Box 2 of 3 · Inspect and classify every part",
+    "category": "Inspection",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-001"
+    ],
+    "parts": [],
+    "owner": "tammy",
+    "notes": "Record box 2, part name, quantity, condition and one decision per part: approve for reuse, restore or replace. Match existing inventory records first. Split batches if condition differs. Link or create separate repair or sourcing jobs and estimate them separately.",
+    "hours": 2.5,
+    "planned": [
+      "2027-02-23",
+      "2027-02-25"
+    ],
+    "stage": "Boxed parts inspection",
+    "estimateBasis": "Provisional share of the 8 h from MiniPlan row 57 across CE-004, CE-109 and CE-110.",
+    "criteria": "Every part in box 2 has a recorded decision. All restoration and replacement items have follow-up work listed."
+  },
+  {
+    "id": "CE-110",
+    "title": "Box 3 of 3 · Inspect and classify every part",
+    "category": "Inspection",
+    "status": "Not started",
+    "assigned": [
+      "tammy"
+    ],
+    "dependsOn": [
+      "CE-001"
+    ],
+    "parts": [],
+    "owner": "tammy",
+    "notes": "Record box 3, part name, quantity, condition and one decision per part: approve for reuse, restore or replace. Match existing inventory records first. Split batches if condition differs. Link or create separate repair or sourcing jobs and estimate them separately.",
+    "hours": 3,
+    "planned": [
+      "2027-02-26",
+      "2027-02-28"
+    ],
+    "stage": "Boxed parts inspection",
+    "estimateBasis": "Provisional share of the 8 h from MiniPlan row 57 across CE-004, CE-109 and CE-110.",
+    "criteria": "Every part in box 3 has a recorded decision. All restoration and replacement items have follow-up work listed."
+  }
+]

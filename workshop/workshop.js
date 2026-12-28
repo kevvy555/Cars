@@ -1,9 +1,11 @@
+import {historyLink,photoHistory} from './history.js'
+import {ganttChart} from './gantt.js'
 import {load,shortage,closed,conflicts} from './model.js'
 import {profile} from './cars.js'
 
 const $=s=>document.querySelector(s)
 const view=$('#view'),scope=$('#scope')
-const tabs={overview:'Overview',tasks:'Jobs',parts:'Parts & sourcing',timeline:'Timeline',people:'People',budget:'Budget',journal:'Journal',spec:'Specification & references'}
+const tabs={overview:'Overview',tasks:'Jobs',parts:'Parts & sourcing',timeline:'Timeline',people:'People',budget:'Budget',photos:'Photo history',journal:'Journal',spec:'Specification & references'}
 const esc=s=>String(s??'—').replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;').replaceAll('"','&quot;')
 const money=n=>n==null?'—':n.toLocaleString('en-GB',{style:'currency',currency:'GBP'})
 const sum=(rows,key)=>rows.reduce((s,r)=>s+r[key],0)
@@ -50,6 +52,7 @@ function overview(){
       <div class="stats">${metric('Jobs done',active.length?done+' / '+active.length:'—')}${metric('To buy',p.inventory.filter(shortage).length)}${metric('To restore',p.inventory.filter(i=>i.action==='Restore'&&i.verification==='Confirmed'&&i.ready+i.installed<i.required).length)}</div>
       ${active.length?`<progress aria-label="Tasks complete" max="${active.length}" value="${done}"></progress>`:''}</div></a>`
   }).join('')}</div>
+  ${historyLink(projects,esc)}
   <div class="grid panels">${box('Ready to start',jobs(ready,'Jobs appear here once prerequisites and parts are ready.'))}
   ${box('Waiting or blocked',jobs(pending,'No recorded blockers.'))}
   ${box('Next seven days',jobs(week,'No work scheduled for the next seven days.'))}
@@ -86,23 +89,40 @@ function filterList(isParts){
 }
 
 function timeline(){
-  view.innerHTML=`<div class="filters"><select aria-label="Schedule"><option value="planned">Planned</option><option value="forecast">Forecast</option><option value="actual">Actual</option></select>Shared people and equipment are checked across both cars.</div><article id="chart"></article>`
-  const select=view.querySelector('select')
+  view.innerHTML=`<div class="filters gantt-controls">
+    <select aria-label="Schedule"><option value="planned">Planned</option><option value="forecast">Forecast</option><option value="actual">Actual</option></select>
+    <select aria-label="Person"><option value="all">Everyone</option>${db.people.map(p=>`<option value="${p.id}">${esc(p.name)}</option>`).join('')}<option value="">Unassigned</option></select>
+    <select aria-label="Time scale"><option>Months</option><option>Weeks</option></select>
+    <button type="button" id="expand">Expand all</button><button type="button" id="collapse">Collapse all</button>
+    </div><div id="chart"></div>`
+  const [schedule,person,scale]=view.querySelectorAll('select')
   function draw(){
-    const mode=select.value,clashes=conflicts(db.tasks,mode)
-    const rows=tasks.filter(t=>t[mode]).sort((a,b)=>a[mode][0].localeCompare(b[mode][0]))
-    const from=Math.min(...rows.map(t=>Date.parse(t[mode][0])))
-    const day=86400000,span=Math.max(...rows.map(t=>Date.parse(t[mode][1])))+day-from
-    $('#chart').innerHTML=(rows.length?`<div class="line"><b>${new Date(from).toISOString().slice(0,10)}</b><b>${new Date(from+span-day).toISOString().slice(0,10)}</b></div>`+rows.map(t=>{
-      const [start,end]=t[mode].map(Date.parse)
-      return `<div class="slot ${t.project}">${row(t)}${t[mode].join(' → ')} · ${(t.resources??[]).map(id=>esc(record(id).name)).join(', ')}
-      <div class="track"><div style="margin-left:${100*(start-from)/span}%;width:${100*(end-start+day)/span}%"></div></div>
-      ${clashes.has(t.id)?`<strong>Possible overlap with ${clashes.get(t.id).join(', ')}</strong>`:''}</div>`
-    }).join(''):empty('No dates recorded for this schedule. Add a start and finish to a job to plot it here.'))+
-    '<h3>Unscheduled</h3>'+jobs(tasks.filter(t=>!t[mode]),'No undated jobs.')+
-    '<h3>Project milestones</h3>'+(entries('milestones').reverse().map(entry).join('')||empty('No milestones set.'))
+    const expanded=new Set([...view.querySelectorAll(".g-stage[open]")].map(el=>el.dataset.stage))
+    const mode=schedule.value,clashes=conflicts(db.tasks,mode)
+    const filtered=tasks.filter(t=>person.value==='all'||(person.value?t.assigned.includes(person.value):!t.assigned.length))
+    const rows=filtered.filter(t=>t[mode])
+    const marks=entries('milestones').reverse()
+    const undated=filtered.filter(t=>!t[mode])
+    const warnings=rows.filter(t=>clashes.has(t.id)).map(t=>`<div class="g-alert">${t.id} · Possible overlap with ${clashes.get(t.id).join(', ')}</div>`).join('')
+    const chart=rows.length?ganttChart({rows,mode,weekly:scale.value==='Weeks',marks:marks.filter(m=>m.date),people:db.people,esc,record,clashes}):empty('No dates recorded for this schedule and person.')
+    $('#chart').innerHTML=`<article class="g-card"><div class="line"><h2>${rows.length} scheduled jobs</h2>
+      <span>Select a stage to see jobs, then a job for details.</span></div>
+      ${warnings}${chart}
+      <p>Bars show scheduled days. ${mode==='actual'?'':'Hours are remaining estimates spread evenly across each job’s dates. ? means hours are still unknown. '}Diamonds mark project targets. Overlaps are checked across both cars.</p></article>
+      <article><h2>Project milestones</h2>${marks.map(m=>`<div tabindex="-1" id="milestone-${m.id}">${entry(m)}</div>`).join('')||empty('No milestones set.')}</article>
+      <article><details><summary><b>Without ${mode} dates (${undated.length})</b></summary>${jobs(undated,'All jobs have dates.')}</details></article>`
+    for(const group of view.querySelectorAll('.g-stage')) group.open=expanded.has(group.dataset.stage)
+    for(const id of ['expand','collapse']){
+      const button=$('#'+id)
+      button.disabled=!rows.length
+      button.onclick=()=>view.querySelectorAll('.g-stage').forEach(group=>group.open=id==='expand')
+    }
+    for(const pin of view.querySelectorAll('[data-mark]'))pin.onclick=e=>{
+      e.preventDefault()
+      document.getElementById('milestone-'+pin.dataset.mark).focus()
+    }
   }
-  select.onchange=draw
+  for(const control of [schedule,person,scale]) control.onchange=draw
   draw()
 }
 
@@ -133,7 +153,8 @@ function render(){
   document.title=tabs[tab]+' · '+scope.selectedOptions[0].text+' · Restoration Workshop'
   if(tab==='tasks'||tab==='parts') return filterList(tab==='parts')
   if(tab==='timeline') return timeline()
-  if(tab==='journal') view.innerHTML=box('Workshop journal',entries('journal').map(entry).join('')||empty('No updates recorded yet.'))+box('Decision log',entries('decisions').map(entry).join('')||empty('No decisions recorded.'))
+  if(tab==='photos') return photoHistory(view,projects,esc)
+  if(tab==='journal') view.innerHTML=historyLink(projects,esc)+box('Workshop journal',entries('journal').map(entry).join('')||empty('No updates recorded yet.'))+box('Decision log',entries('decisions').map(entry).join('')||empty('No decisions recorded.'))
   else if(tab==='spec') view.innerHTML=`<div class="grid">`+projects.map(p=>box(p.name,Object.entries(p.specification).map(([k,v])=>`<p class="line">${esc(k)}<b>${esc(v??'To confirm')}</b></p>`).join('')+links(p.references))).join('')+'</div>'+box('Parts research',links(db.references))
   else view.innerHTML=({overview,people,budget})[tab]()
 }

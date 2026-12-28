@@ -1,15 +1,691 @@
 {
   "specification": {
-    "Year": null,
-    "Engine": null,
-    "Gearbox": null,
-    "Suspension": null,
-    "Build specification": null
+    "Year": "1979",
+    "Engine": "1100 · rebuilt",
+    "Gearbox": "Standard Mini gearbox · no known issues",
+    "Suspension": "Keep front suspension. Rear restored, inspection due.",
+    "Build specification": "Mostly original, with uprated front disc brakes",
+    "Current colour": "Blue",
+    "Planned colour": "Blue",
+    "Brake servo": "Remote planned unless an inline servo fits. Fitment still to confirm.",
+    "Paint scope": "Spray only the areas that need it. Strip existing underseal and repaint the underside.",
+    "Fuel system": "Tank and pump serviceable. Check fuel lines. Carburettor works, has not been refurbished and is low priority.",
+    "Exhaust": "New system needed. Manifold on hand.",
+    "Steering": "Check existing rack.",
+    "Electrical": "Keep the original fuse box and electrical configuration. Electronic ignition under consideration. Starter and alternator need no work. Lights, switches and instruments are serviceable.",
+    "Wiring loom": "Working but old. Replacement preferred, pending a final decision.",
+    "Battery": "New battery required.",
+    "Cooling": "Radiator serviceable. Inspect hoses before deciding on replacement. Water pump replaced during engine rebuild.",
+    "Heating": "Heater good. Controls, cables and ducting complete. No matrix flush or replacement needed.",
+    "Interior": "Retain the front and rear seats, carpets, headlining, door cards, steering wheel and seat belts. Check the rear interior side panels.",
+    "Interior fittings": "Dashboard needs no repairs. Sun visors, mirrors, handles, grab straps and other fittings are serviceable.",
+    "Load area": "No work needed on the load floor, trim or folding seat mechanism.",
+    "Soundproofing": "New material already on hand for under the existing carpets.",
+    "Doors": "Front doors, locks, handles, window winders and front and rear perimeter seals are good. Inspect rear barn doors and hinges.",
+    "Glass and seals": "Retain the windscreen, its rubber and locking strip. Check front window seals and channels. Refit existing rear side glass with new rubbers already on hand. Barn door glass and rubbers are good.",
+    "Wipers and washers": "Check both systems.",
+    "Exterior trim": "Replace the side mouldings and wheel arch trims. No roof gutter trim required. No wood-effect panels fitted.",
+    "Brightwork": "Re-chrome the front bumper, rear bumpers and headlamp surrounds. Check the grille, mirrors, badges and lettering, number plates and plate lights.",
+    "Bonnet": "Hinges, catch and release mechanism are serviceable.",
+    "Road wheels": "Fully refurbish the four existing 10-inch steel wheels. Reuse wheel nuts and hubcaps or centre caps.",
+    "Tyres": "Four new road tyres required. Confirm size before ordering. Check the spare wheel and tyre separately.",
+    "Wheel tools": "Jack and wheel brace present. Condition unconfirmed.",
+    "Engine installation": "Mounts and fittings on hand. Clutch replaced during rebuild.",
+    "Driveshafts and hubs": "Confirm existing driveshaft and CV joint compatibility with the chosen front hubs before purchase.",
+    "Brake checks": "Check pipes, hoses and handbrake cables. Inspect rear brakes when removing the rear subframe.",
+    "Ignition": "Points fitted. Consider electronic ignition before committing to a replacement.",
+    "Consumables budget": "Engine oil only at present. Quantity and cost to confirm.",
+    "Road target": "MOT planned. Aim to return to the road by 30 September 2027."
   },
   "budget": null,
   "expenses": [],
-  "milestones": [],
-  "decisions": [],
-  "journal": [],
-  "references": []
+  "milestones": [
+    {
+      "id": "CE-M001",
+      "title": "January and February · Clubman preparation",
+      "date": "2027-02-28",
+      "notes": "Tammy leads preparation while Kevin works on the floor and pillars. Draft checkpoint."
+    },
+    {
+      "id": "CE-M002",
+      "title": "August · final spraying target",
+      "date": "2027-08-31",
+      "notes": "Aim for 9–15 August. Reassembly is planned from 16 August, so any delay reduces the time before the MOT."
+    },
+    {
+      "id": "CE-M003",
+      "date": "2027-09-21",
+      "title": "Proposed first MOT",
+      "notes": "Planning date only. Record the actual appointment and result."
+    },
+    {
+      "id": "CE-M004",
+      "date": "2027-09-30",
+      "title": "Clubman back on the road",
+      "notes": "Target subject to successful commissioning, MOT and resolution of outstanding issues."
+    }
+  ],
+  "decisions": [
+    {
+      "id": "CE-D001",
+      "date": "2026-12-27",
+      "title": "Retain the blue finish and mostly original specification",
+      "status": "Agreed",
+      "notes": "Keep the 1100 and standard Mini gearbox. Upgrade the front brakes to discs."
+    },
+    {
+      "id": "CE-D002",
+      "date": "2026-12-27",
+      "title": "Can an inline brake servo fit the Clubman?",
+      "status": "Open",
+      "notes": "Kevin to check compatibility with the proposed front discs and available space. The plan is a remote servo unless an inline unit fits. No servo selected or ordered through the Workshop."
+    },
+    {
+      "id": "CE-D003",
+      "date": "2026-12-27",
+      "title": "Limit body spraying to the areas that need paint",
+      "status": "Agreed",
+      "notes": "Retain sound blue paint. The underside will have the old underseal removed and be repainted."
+    },
+    {
+      "id": "CE-D004",
+      "date": "2026-12-28",
+      "title": "Confirm left front pillar work",
+      "status": "Agreed",
+      "notes": "MiniPlan lists cleaning, welding and grinding (8 h). Confirm whether still needed before scheduling.\nLeft front pillar repair confirmed. Allow 4 h for Tammy to clean and 4 h for Kevin to weld and grind."
+    },
+    {
+      "id": "CE-D005",
+      "date": "2026-12-28",
+      "title": "Confirm which subframe MiniPlan covered",
+      "status": "Agreed",
+      "notes": "Cleaning, assembly and refitting (28 h) provisionally allocated to the front. Rear previously restored.\nFront subframe confirmed. Kevin revised the total from 28 h to approximately 10 h including refitting. The split between operations is provisional."
+    },
+    {
+      "id": "CE-D006",
+      "date": "2026-12-28",
+      "title": "Confirm paint assignments",
+      "status": "Agreed",
+      "notes": "MiniPlan assigned 4 h each for undercoat and topcoat to Kevin. Current spraying role suggests Tammy for both.\nTammy will apply both undercoat and topcoat."
+    },
+    {
+      "id": "CE-D007",
+      "title": "Prioritise the Clubman and work in parallel",
+      "notes": "Kevin and Tammy can work simultaneously. Prioritise the Clubman in January and February, particularly Tammy’s preparation. Reserve May for Cooper S shell work. Defer the main Cooper S build until the Clubman is finished.",
+      "date": "2026-12-28",
+      "status": "Agreed"
+    },
+    {
+      "id": "CE-D008",
+      "title": "Replace the working but ageing wiring loom?",
+      "date": "2026-12-28",
+      "status": "Open",
+      "notes": "A new loom is preferred due to age. Retain the original configuration and fuse box either way. Confirm the choice before ordering."
+    },
+    {
+      "id": "CE-D009",
+      "date": "2026-12-28",
+      "title": "Keep points or convert to electronic ignition?",
+      "status": "Open",
+      "notes": "Electronic ignition preferred for consideration. No kit selected. Revisit the original electrical plan alongside the loom decision."
+    }
+  ],
+  "journal": [
+    {
+      "id": "CE-J001",
+      "date": "2026-12-27",
+      "title": "Clubman Estate condition at the start of tracking",
+      "notes": "The shell is generally good. The right-hand side was previously restored, but the right-hand A-panel and A-post still need replacing. The rear subframe, headlining, rear lights, dashboard and instruments remain fitted. Everything else has been stripped. The front panel, both front wings and rear windows are off. Replacement panels forward of the A-panels have been made and are ready to fit. Check exactly which panels are in the set before ordering anything. The left floor and rear window surrounds also need replacing. This entry records the current condition, not the dates of the earlier work."
+    },
+    {
+      "id": "CE-J002",
+      "date": "2026-12-27",
+      "title": "Panel inventory and remaining shell repairs",
+      "notes": "On hand are the front panel, both wings, two A-panels, the right-hand A-post and the panels ahead of the A-posts. Only the right A-panel is scheduled for replacement. The complete left half-floor includes the inner and outer sills. The window repairs concern the rear side windows. Check whether the floor and window repair sections are in stock. The rear subframe has already been stripped. Remove it for inspection without repeating that work."
+    },
+    {
+      "id": "CE-J003",
+      "date": "2026-12-28",
+      "title": "Mechanical review and confirmed stock",
+      "notes": "Engine rebuilt. No known gearbox issues. Front subframe unrestored, front suspension to be retained. Inspect the restored rear suspension, steering rack and fuel lines. Fuel tank OK. Buy front disc conversion parts and a new exhaust excluding the manifold. Left half-floor with both sills and rear side window repair panels confirmed on hand."
+    },
+    {
+      "id": "CE-J004",
+      "date": "2026-12-28",
+      "title": "Earlier MiniPlan estimates reconciled",
+      "notes": "43 job rows. Original estimates were 112 h for Kevin and 56 h for Tammy. Rows marked done accounted for 17 h and 4 h respectively. These are estimates, not logged time. The remaining 147 h include work still to confirm and exclude unestimated additions. Undercoat and topcoat provisionally moved to Tammy in line with current spraying responsibilities. The older pillar fitting and grinding entries do not close the right A-post replacement."
+    },
+    {
+      "id": "CE-J005",
+      "title": "2027 draft workload and spraying plan",
+      "notes": "The 10 h front subframe estimate replaces 28 h. The revised baseline is 129 h. Draft allowances add 34 h for previously unestimated jobs, including 16 h for removing underseal and repainting the underside. The plan allocates 141 h through final spraying and 22 h to the remaining listed work. Dates are planning windows, not commitments. May is reserved for the Cooper S. No completion date has been set for reassembly.\nJanuary · Kevin 14 h, Tammy 20 h (7 h provisional)\nFebruary · Kevin 14 h, Tammy 22 h (10 h provisional)\nMarch · Kevin 18 h, Tammy 0 h (0 h provisional)\nAugust · Kevin 0 h, Tammy 8 h (0 h provisional)\nAfter spraying · Kevin 22 h, Tammy 0 h (2 h provisional)\nJune · Kevin 4 h, Tammy 12 h (4 h provisional)\nApril · Kevin 10 h, Tammy 10 h (8 h provisional)\nJuly · Kevin 5 h, Tammy 4 h (3 h provisional)",
+      "date": "2026-12-28"
+    },
+    {
+      "id": "CE-J006",
+      "date": "2026-12-28",
+      "title": "Electrical, cooling and heating review",
+      "notes": "New battery required. Replacement loom under consideration. No upgrades or repairs planned for the starter, alternator, lighting, switches or instruments. Check coolant hoses before buying. Radiator serviceable and water pump already replaced with the engine rebuild. Heater and controls complete. No matrix work required. Added 14 provisional hours for Kevin, including two in June and twelve in reassembly. These exclude any additional work uncovered during inspection."
+    },
+    {
+      "id": "CE-J007",
+      "date": "2026-12-28",
+      "title": "Interior and upholstery review",
+      "notes": "Keep the seats, carpets, door cards, steering wheel and seat belts. Leave the headlining and dashboard in place. No repairs reported for the dashboard, fittings or Estate load area. Check the rear side panels before refitting. Install the new soundproofing already on hand under the existing carpets. Retain the original four-hour refit allowance and allow a provisional half-hour for the separate inspection."
+    },
+    {
+      "id": "CE-J008",
+      "date": "2026-12-28",
+      "title": "Doors, glazing and weather seals",
+      "notes": "Front doors, locks, handles, window winders, perimeter seals and barn door glazing are serviceable. Keep the windscreen and its rubber and locking strip. Retain rear side glass and fit the new rubbers already held. Check the barn doors, hinges, front window seals and channels, and wiper and washer systems before buying anything. Allow 2.5 h for checks and 7 h for additional refitting. The existing two-hour side glass job remains unchanged."
+    },
+    {
+      "id": "CE-J009",
+      "date": "2026-12-28",
+      "title": "Exterior trim and brightwork review",
+      "notes": "Re-chrome the front bumper, rear bumpers and headlamp surrounds together if practical. Replace side mouldings and wheel arch trims. Inspect the grille, exterior mirrors, badges and lettering, number plates and number plate lights before deciding on repairs or purchases. Bonnet hardware is sound. No roof gutter trim needed and no wood-effect trim fitted. Draft allowance of 4 h for inspection and sourcing and 6.5 h for refitting. Specialist time and prices remain unknown."
+    },
+    {
+      "id": "CE-J010",
+      "date": "2026-12-28",
+      "title": "Steel wheels and tyres",
+      "notes": "Keep the four 10-inch steel wheels for full refurbishment. Reuse nuts and caps. Buy four new tyres. Check the spare wheel and spare tyre before deciding whether either needs work. Jack and brace present. Check front disc clearance with the retained wheels before ordering. Allow 4.5 hours provisionally for checks, coordination and refitting, excluding refurbishment and tyre fitting labour."
+    },
+    {
+      "id": "CE-J011",
+      "date": "2026-12-28",
+      "title": "Commissioning and September road target",
+      "notes": "Engine mounts and fittings held. Clutch replaced, fuel pump serviceable and carburettor working. Check rear brakes on subframe removal, cables, pipes, hoses and compatibility of existing driveshafts and CV joints with the planned hubs. Points currently fitted. Electronic ignition remains a proposal. Budget for oil only for now. Draft remaining workload 219 h, including 59 h after spraying. Proposed first MOT on 21 September leaves 22–29 September for follow-up before the 30 September target. No booking made. Repairs, optional upgrades and retests are not yet estimated."
+    },
+    {
+      "id": "CE-J012",
+      "date": "2026-12-28",
+      "title": "Three boxes of parts to inspect",
+      "notes": "Tammy will inspect every part in the three boxes and record whether to approve it for reuse, restore it or replace it. The original eight hours from MiniPlan row 57 are shared across CE-004, CE-109 and CE-110 for inspection and recording only. Review the estimate after box 1. Restoration and purchasing will be planned separately as needed."
+    }
+  ],
+  "references": [],
+  "photoHistory": [
+    {
+      "date": "2009-12-21",
+      "title": "The Clubman in the snow",
+      "summary": "The earliest photo shows the Estate assembled. The twin side stripes, steel wheels and window trim make a useful reference for reassembly.",
+      "photos": [
+        {
+          "id": "ce-001",
+          "time": "15:10:34",
+          "original": "DSC00197.JPG",
+          "caption": "Snow on the roof of the blue Clubman Estate, seen from the side with its silver stripes and steel wheels."
+        }
+      ]
+    },
+    {
+      "date": "2011-09-29",
+      "title": "A replacement floor panel",
+      "summary": "The first close-up of repair work in the collection shows the shape of the ribbed panel before it appears in the car.",
+      "photos": [
+        {
+          "id": "ce-002",
+          "time": "18:29:16",
+          "original": "DSC02161.JPG",
+          "caption": "A ribbed replacement floor panel with upturned edges and two holes at the end."
+        }
+      ]
+    },
+    {
+      "date": "2011-12-15",
+      "title": "Inside the footwell",
+      "summary": "A light-coloured section is visible in the footwell. The later January views show how the floor meets the sill and tunnel.",
+      "photos": [
+        {
+          "id": "ce-003",
+          "time": "19:28:59",
+          "original": "DSC02249.JPG",
+          "caption": "The light-coloured floor section in the front footwell, with the surrounding blue paint still visible."
+        }
+      ]
+    },
+    {
+      "date": "2012-01-13",
+      "title": "First restoration · floors and lower body",
+      "summary": "With the interior stripped, the floor joints are visible from above. Outside, a line of welds traces the repair between the rear arch and the door opening.",
+      "photos": [
+        {
+          "id": "ce-004",
+          "time": "09:54:38",
+          "original": "DSC02305.JPG",
+          "caption": "Looking through the open rear of the shell towards the dashboard and stripped cabin."
+        },
+        {
+          "id": "ce-005",
+          "time": "09:55:08",
+          "original": "DSC02306.JPG",
+          "caption": "A bare metal repair below the side stripes, between the rear wheel arch and the doorway."
+        },
+        {
+          "id": "ce-006",
+          "time": "09:55:48",
+          "original": "DSC02308.JPG",
+          "caption": "Close view of the welds along the upper and lower edges of the repair panel."
+        },
+        {
+          "id": "ce-007",
+          "time": "09:56:30",
+          "original": "DSC02310.JPG",
+          "caption": "The two ribbed floor sections meet the blue centre tunnel."
+        },
+        {
+          "id": "ce-008",
+          "time": "09:57:25",
+          "original": "DSC02312.JPG",
+          "caption": "Floor panels on either side of the tunnel, with the crossmember visible at one end."
+        },
+        {
+          "id": "ce-009",
+          "time": "09:57:37",
+          "original": "DSC02313.JPG",
+          "caption": "The inner edge of the sill viewed from inside the cabin."
+        },
+        {
+          "id": "ce-010",
+          "time": "09:57:52",
+          "original": "DSC02314.JPG",
+          "caption": "The light-coloured footwell panel and the seam along the door opening."
+        },
+        {
+          "id": "ce-011",
+          "time": "09:58:01",
+          "original": "DSC02315.JPG",
+          "caption": "A closer look at the long floor-to-sill joint."
+        },
+        {
+          "id": "ce-012",
+          "time": "09:58:14",
+          "original": "DSC02316.JPG",
+          "caption": "The lower side repair where it meets the back of the door aperture."
+        },
+        {
+          "id": "ce-013",
+          "time": "09:58:28",
+          "original": "DSC02317.JPG",
+          "caption": "Bare metal along the lower rear corner and the edge of the wheel arch."
+        },
+        {
+          "id": "ce-014",
+          "time": "09:58:46",
+          "original": "DSC02318.JPG",
+          "caption": "Rear view with both lamp clusters still in place and the spare-wheel well exposed."
+        }
+      ]
+    },
+    {
+      "date": "2012-02-05",
+      "title": "Masking the rear quarter",
+      "summary": "The spare-wheel well has a uniform light coating. Newspaper protects the side panels around the arch and along the sill.",
+      "photos": [
+        {
+          "id": "ce-015",
+          "time": "15:18:53",
+          "original": "DSC02343.JPG",
+          "caption": "A light grey coating now covers the spare-wheel well and surrounding load floor."
+        },
+        {
+          "id": "ce-016",
+          "time": "15:19:27",
+          "original": "DSC02345.JPG",
+          "caption": "Newspaper taped along the side panel above the wheel arch and sill."
+        },
+        {
+          "id": "ce-017",
+          "time": "15:19:45",
+          "original": "DSC02346.JPG",
+          "caption": "A wider view of the masking around the rear arch and the open doorway."
+        }
+      ]
+    },
+    {
+      "date": "2012-02-29",
+      "title": "Blue returns to the shell",
+      "summary": "The early hours show the masked door openings. That evening the camera moves inside to the blue floor, spare-wheel well and handbrake tunnel.",
+      "photos": [
+        {
+          "id": "ce-018",
+          "time": "00:33:04",
+          "original": "DSC02400.JPG",
+          "caption": "Blue paint on the lower door aperture with the adjacent body masked in plastic."
+        },
+        {
+          "id": "ce-019",
+          "time": "00:33:27",
+          "original": "DSC02401.JPG",
+          "caption": "The freshly blue sill and door opening seen from the side."
+        },
+        {
+          "id": "ce-020",
+          "time": "00:33:46",
+          "original": "DSC02402.JPG",
+          "caption": "Close view of the lower corner of the masked doorway."
+        },
+        {
+          "id": "ce-021",
+          "time": "00:33:58",
+          "original": "DSC02403.JPG",
+          "caption": "Plastic sheeting covers the upper body around the painted lower side."
+        },
+        {
+          "id": "ce-022",
+          "time": "22:18:19",
+          "original": "DSC02410.JPG",
+          "caption": "Looking down over the blue load floor towards the spare-wheel well."
+        },
+        {
+          "id": "ce-023",
+          "time": "22:18:35",
+          "original": "DSC02411.JPG",
+          "caption": "The spare-wheel recess now finished in blue."
+        },
+        {
+          "id": "ce-024",
+          "time": "22:19:13",
+          "original": "DSC02412.JPG",
+          "caption": "Close view of the textured blue coating at a floor seam."
+        },
+        {
+          "id": "ce-025",
+          "time": "22:20:32",
+          "original": "DSC02414.JPG",
+          "caption": "Blue paint across the ribbed floor and along the sill."
+        },
+        {
+          "id": "ce-026",
+          "time": "22:20:45",
+          "original": "DSC02415.JPG",
+          "caption": "The painted cabin floor and crossmember seen through the door aperture."
+        },
+        {
+          "id": "ce-027",
+          "time": "22:20:57",
+          "original": "DSC02416.JPG",
+          "caption": "The handbrake lever above the newly painted centre tunnel."
+        },
+        {
+          "id": "ce-028",
+          "time": "22:21:30",
+          "original": "DSC02417.JPG",
+          "caption": "A closer view of the handbrake mechanism and blue floor pressing."
+        }
+      ]
+    },
+    {
+      "date": "2012-03-04",
+      "title": "Paintwork under the workshop lights",
+      "summary": "The masking is still in place around the openings and wheel. Two loose panels have also been painted blue.",
+      "photos": [
+        {
+          "id": "ce-029",
+          "time": "21:06:14",
+          "original": "DSC02425.JPG",
+          "caption": "The blue door aperture, with protective sheeting still in place."
+        },
+        {
+          "id": "ce-030",
+          "time": "21:06:57",
+          "original": "DSC02428.JPG",
+          "caption": "Two separate blue-painted metal panels laid side by side."
+        },
+        {
+          "id": "ce-031",
+          "time": "21:07:56",
+          "original": "DSC02431.JPG",
+          "caption": "The painted side panel and masked rear wheel under the workshop light."
+        },
+        {
+          "id": "ce-032",
+          "time": "21:08:13",
+          "original": "DSC02432.JPG",
+          "caption": "Close view of the blue finish beside the masking tape."
+        }
+      ]
+    },
+    {
+      "date": "2012-03-05",
+      "title": "The stripes reappear",
+      "summary": "With the masking removed, the photographs show the blue finish around the rear arch, door opening and sill.",
+      "photos": [
+        {
+          "id": "ce-033",
+          "time": "22:07:49",
+          "original": "DSC02433.JPG",
+          "caption": "The masking is off, revealing the stripes above the rear wheel arch."
+        },
+        {
+          "id": "ce-034",
+          "time": "22:08:07",
+          "original": "DSC02434.JPG",
+          "caption": "The open doorway with a dark floor mat beside the blue crossmember."
+        },
+        {
+          "id": "ce-035",
+          "time": "22:08:20",
+          "original": "DSC02435.JPG",
+          "caption": "A view along the door pillar and painted sill towards the front wheel."
+        },
+        {
+          "id": "ce-036",
+          "time": "22:08:34",
+          "original": "DSC02436.JPG",
+          "caption": "The lower rear quarter panel and arch below the pair of stripes."
+        },
+        {
+          "id": "ce-037",
+          "time": "22:08:48",
+          "original": "DSC02437.JPG",
+          "caption": "The rear corner with the filler recess and steel wheel visible."
+        }
+      ]
+    },
+    {
+      "date": "2013-12-18",
+      "title": "Back outside",
+      "summary": "The Estate appears assembled again beside the garage. This is the last outdoor view in the collection.",
+      "photos": [
+        {
+          "id": "ce-038",
+          "time": "08:19:16",
+          "original": "20131218_081917.jpg",
+          "caption": "A wider outdoor view of the assembled Estate in the early morning."
+        }
+      ]
+    },
+    {
+      "date": "2016-10-04",
+      "title": "A closer look at corrosion",
+      "summary": "The focus shifts to wear in the footwell and corrosion around the front panel openings, with close-ups of the affected edges.",
+      "photos": [
+        {
+          "id": "ce-039",
+          "time": "21:06:24",
+          "original": "IMG_20161004_210621.jpg",
+          "caption": "Worn blue paint and patches of rust on the ribbed floor."
+        },
+        {
+          "id": "ce-040",
+          "time": "21:06:48",
+          "original": "IMG_20161004_210646.jpg",
+          "caption": "Another view of the floor pressing and nearby opening under brighter light."
+        },
+        {
+          "id": "ce-041",
+          "time": "21:07:28",
+          "original": "IMG_20161004_210727.jpg",
+          "caption": "Corrosion along the footwell seam below the pedals."
+        },
+        {
+          "id": "ce-042",
+          "time": "21:07:51",
+          "original": "IMG_20161004_210749.jpg",
+          "caption": "The exposed front panel with rust around the lamp apertures."
+        },
+        {
+          "id": "ce-043",
+          "time": "21:08:02",
+          "original": "IMG_20161004_210801.jpg",
+          "caption": "Close view of a perforated mounting area beside a rectangular front opening."
+        },
+        {
+          "id": "ce-044",
+          "time": "21:08:23",
+          "original": "IMG_20161004_210822.jpg",
+          "caption": "Bare steel and extensive corrosion along the lower edge of the inner panel."
+        }
+      ]
+    },
+    {
+      "date": "2017-01-11",
+      "title": "The stripped shell",
+      "summary": "A wide shot places the detailed photographs of the exposed front structure, sill and rear side window channel in context.",
+      "photos": [
+        {
+          "id": "ce-045",
+          "time": "22:01:43",
+          "original": "IMG_20170111_220140.jpg",
+          "caption": "The stripped footwell and door pillar with the dashboard still in place."
+        },
+        {
+          "id": "ce-046",
+          "time": "22:01:53",
+          "original": "IMG_20170111_220151.jpg",
+          "caption": "Exposed inner panel with bare metal around the front apertures."
+        },
+        {
+          "id": "ce-047",
+          "time": "22:02:10",
+          "original": "IMG_20170111_220208.jpg",
+          "caption": "Corrosion along the edges and seams of the exposed front structure."
+        },
+        {
+          "id": "ce-048",
+          "time": "22:02:20",
+          "original": "IMG_20170111_220217.jpg",
+          "caption": "Rust on the blue floor beside the battery and aerosol can."
+        },
+        {
+          "id": "ce-049",
+          "time": "22:02:35",
+          "original": "IMG_20170111_220232.jpg",
+          "caption": "The heavily corroded sill beneath the open doorway."
+        },
+        {
+          "id": "ce-050",
+          "time": "22:02:45",
+          "original": "IMG_20170111_220242.jpg",
+          "caption": "A vertical joint in the exposed front structure with a dark repaired strip."
+        },
+        {
+          "id": "ce-051",
+          "time": "22:03:34",
+          "original": "IMG_20170111_220331.jpg",
+          "caption": "The empty engine bay, with wiring and lines still across the bulkhead."
+        },
+        {
+          "id": "ce-052",
+          "time": "22:03:43",
+          "original": "IMG_20170111_220340.jpg",
+          "caption": "A wide view of the supported shell with the engine and outer wings removed."
+        },
+        {
+          "id": "ce-053",
+          "time": "22:03:52",
+          "original": "IMG_20170111_220350.jpg",
+          "caption": "The door aperture and exposed front pillar beside the instrument panel."
+        },
+        {
+          "id": "ce-054",
+          "time": "22:04:03",
+          "original": "IMG_20170111_220401.jpg",
+          "caption": "Rust along the bottom of the rear side window opening with the glass out."
+        },
+        {
+          "id": "ce-055",
+          "time": "22:04:21",
+          "original": "IMG_20170111_220419.jpg",
+          "caption": "The exposed top seam where the front panel edges meet."
+        },
+        {
+          "id": "ce-056",
+          "time": "22:04:32",
+          "original": "IMG_20170111_220429.jpg",
+          "caption": "Perforation next to the circular opening in the inner panel."
+        },
+        {
+          "id": "ce-057",
+          "time": "22:04:39",
+          "original": "IMG_20170111_220437.jpg",
+          "caption": "A second angle showing metal loss below the same opening."
+        }
+      ]
+    },
+    {
+      "date": "2017-01-21",
+      "title": "Following the floor seams",
+      "summary": "The camera tracks the edge of the floor, across the crossmember and towards the centre tunnel, recording both sound-looking paint and areas of metal loss.",
+      "photos": [
+        {
+          "id": "ce-058",
+          "time": "18:40:37",
+          "original": "IMG_20170121_184034.jpg",
+          "caption": "An opening in the corroded floor edge beside the sill."
+        },
+        {
+          "id": "ce-059",
+          "time": "18:40:43",
+          "original": "IMG_20170121_184040.jpg",
+          "caption": "Rust on the vertical panel below the dashboard."
+        },
+        {
+          "id": "ce-060",
+          "time": "18:40:47",
+          "original": "IMG_20170121_184045.jpg",
+          "caption": "Exposed wiring beside a circular opening and a corroded lower seam."
+        },
+        {
+          "id": "ce-061",
+          "time": "18:41:14",
+          "original": "IMG_20170121_184111.jpg",
+          "caption": "The seat crossmember and ribbed floor with a loose cable across them."
+        },
+        {
+          "id": "ce-062",
+          "time": "18:41:30",
+          "original": "IMG_20170121_184127.jpg",
+          "caption": "The blue floor and crossmember with small patches of surface corrosion."
+        },
+        {
+          "id": "ce-063",
+          "time": "18:41:36",
+          "original": "IMG_20170121_184134.jpg",
+          "caption": "Close view of a mounting point and a round plug in the blue panel."
+        },
+        {
+          "id": "ce-064",
+          "time": "18:43:26",
+          "original": "IMG_20170121_184323.jpg",
+          "caption": "A wider view of corrosion spreading across the floor towards the tunnel."
+        }
+      ]
+    },
+    {
+      "date": "2022-08-11",
+      "title": "The shell on stands",
+      "summary": "The latest photograph shows the Estate with its front running gear removed. The angle gives a clear view of the exposed inner wing and the stripped cabin.",
+      "photos": [
+        {
+          "id": "ce-065",
+          "time": "14:26:33",
+          "original": "PXL_20220811_132633216.MP.jpg",
+          "caption": "The stripped shell on supports with the inner wing exposed and a detached blue panel alongside."
+        }
+      ]
+    }
+  ]
 }

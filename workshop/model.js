@@ -40,6 +40,13 @@ export function prepare(db) {
     check(amount(p.budget),p.id)
     links(p.references)
     for(const key of ['tasks','inventory','expenses','journal','decisions','milestones']) register(p[key],key,p.id)
+    for(const session of p.photoHistory??[]){
+      check(date(session.date)&&session.title&&session.summary&&session.photos?.length,p.id+' photo session')
+      register(session.photos,'photo',p.id)
+      for(const shot of session.photos){
+        check(/^(?:[01]\d|2[0-3]):[0-5]\d:[0-5]\d$/.test(shot.time)&&shot.caption&&shot.original,shot.id+' capture record')
+      }
+    }
     for(const e of p.expenses) check(e.title && e.amount!=null && amount(e.amount) && ['Estimate','Committed','Paid'].includes(e.status),e.id)
     for(const r of [...p.journal,...p.milestones,...p.decisions]) {
       check(r.title && (r.date==null ? !p.journal.includes(r) : date(r.date)),r.id)
